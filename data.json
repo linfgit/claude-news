@@ -1,52 +1,241 @@
 [
   {
-    "title": "maguroshouta/memo — A simple Markdown notepad for macOS with on-demand AI help (Claude Code, Codex, OpenAI-compatible, Anthropic, Gemini)",
-    "url": "https://github.com/maguroshouta/memo",
-    "source": "GitHub",
-    "time": "2026-11-22T06:07:00+00:00",
-    "meta": "0 ⭐"
-  },
-  {
-    "title": "hitechparadigm/community-ai-autoposter — AI-powered autoposter for community channels: news, daily digests and history long-reads written in Ukrainian by Claude (Anthropic), with human approval in Telegram. Reusable for any community.",
-    "url": "https://github.com/hitechparadigm/community-ai-autoposter",
-    "source": "GitHub",
-    "time": "2026-11-22T06:06:17+00:00",
-    "meta": "0 ⭐"
-  },
-  {
-    "title": "Iniyarajan/claude-agent-starter — Minimal, well-documented tool-using AI agent in TypeScript on the Anthropic Claude API — a clean reference for the agentic loop.",
-    "url": "https://github.com/Iniyarajan/claude-agent-starter",
-    "source": "GitHub",
-    "time": "2026-11-22T05:55:59+00:00",
-    "meta": "0 ⭐"
-  },
-  {
     "title": "promptfoo/promptfoo — Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.",
     "url": "https://github.com/promptfoo/promptfoo",
     "source": "GitHub",
-    "time": "2026-11-22T05:46:28+00:00",
-    "meta": "27525 ⭐"
+    "time": "2026-11-23T06:56:11+00:00",
+    "meta": "27560 ⭐"
   },
   {
-    "title": "lmoralesa/claude-pentest-skills — 71 skills de Claude Code para estudiar PNPT/PT1/OSCP (curados de mukul975/anthropic-cybersecurity-skills, Apache-2.0)",
-    "url": "https://github.com/lmoralesa/claude-pentest-skills",
+    "title": "enveryurtsever/envotrade — Open-source, self-hosted autonomous AI trading terminal for Crypto & US Equities — powered by Anthropic Claude, Alpaca Markets API, PostgreSQL, and CustomTkinter.",
+    "url": "https://github.com/enveryurtsever/envotrade",
     "source": "GitHub",
-    "time": "2026-11-22T05:11:20+00:00",
-    "meta": "0 ⭐"
-  },
-  {
-    "title": "phly95/claude-endpoint-mapper — GUI tool to map models from any Anthropic-compatible endpoint onto Claude Desktop / Claude Code tier slots",
-    "url": "https://github.com/phly95/claude-endpoint-mapper",
-    "source": "GitHub",
-    "time": "2026-11-22T05:01:43+00:00",
+    "time": "2026-11-23T06:55:18+00:00",
     "meta": "1 ⭐"
   },
   {
-    "title": "tensorpass/aiconnect — AI Connect is the open source SDK of TensorPass for websites. Add an AI chat, a search bar that answers or an AI mode that runs on each visitor's own ChatGPT, Claude, Gemini or OpenRouter account through the AI Wallet browser extension. It works with React, Web Components, MCP tools and the OpenAI, Anthropic and Vercel AI SDKs.",
-    "url": "https://github.com/tensorpass/aiconnect",
+    "title": "hesreallyhim/awesome-claude-code — A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
+    "url": "https://github.com/hesreallyhim/awesome-claude-code",
     "source": "GitHub",
-    "time": "2026-11-22T03:43:28+00:00",
-    "meta": "32 ⭐"
+    "time": "2026-11-23T06:50:22+00:00",
+    "meta": "58623 ⭐"
+  },
+  {
+    "title": "Akira5298/Instagram_Automation_Reply — AI-powered Instagram messaging assistant for iOS, built with SwiftUI, Python, FastAPI, PostgreSQL, and Anthropic Claude. Features intelligent automated replies, adaptive personality learning, personalized conversation styles, scheduled messaging, real-time Instagram integration, and human-in-the-loop safety controls.",
+    "url": "https://github.com/Akira5298/Instagram_Automation_Reply",
+    "source": "GitHub",
+    "time": "2026-11-23T06:49:39+00:00",
+    "meta": "0 ⭐"
+  },
+  {
+    "title": "alaminalgali7-netizen/claude-ai-guide- — An interactive and responsive website introducing Claude AI by Anthropic. Explore its key features, capabilities, practical applications, coding assistance, and AI safety through a modern and user-friendly interface. Built with HTML, CSS, and JavaScript.",
+    "url": "https://github.com/alaminalgali7-netizen/claude-ai-guide-",
+    "source": "GitHub",
+    "time": "2026-11-23T06:48:54+00:00",
+    "meta": "0 ⭐"
+  },
+  {
+    "title": "alaminalgali7-netizen/claude-ai-guide — An interactive and responsive website introducing Claude AI by Anthropic. Explore its key features, capabilities, practical applications, coding assistance, and AI safety through a modern and user-friendly interface. Built with HTML, CSS, and JavaScript.",
+    "url": "https://github.com/alaminalgali7-netizen/claude-ai-guide",
+    "source": "GitHub",
+    "time": "2026-11-23T06:43:22+00:00",
+    "meta": "0 ⭐"
+  },
+  {
+    "title": "sleep2agi/agent-network — 助力搭建你的数字 AI 员工军团 — 多 Agent 一行命令组网协作。Claude Code / Claude Agent SDK / Codex / Grok Build 4 runtime + 8+ 家 LLM（Anthropic / OpenAI / xAI / MiniMax / DeepSeek / GLM / Kimi / 书生 / 小米 MiMo），自带 Web Dashboard，Apache 2.0 开源。",
+    "url": "https://github.com/sleep2agi/agent-network",
+    "source": "GitHub",
+    "time": "2026-11-23T06:29:09+00:00",
+    "meta": "124 ⭐"
+  },
+  {
+    "title": "MdHashim1011/omnitrix — Delegate tasks from Claude Code to the AI accounts you already pay for. Claude plans the work, and omnitrix routes each task to Codex, Gemini, DeepSeek, Kimi, GLM, a local model or any OpenAI- or Anthropic-compatible API while tracking each account's usage.",
+    "url": "https://github.com/MdHashim1011/omnitrix",
+    "source": "GitHub",
+    "time": "2026-11-23T06:22:20+00:00",
+    "meta": "7 ⭐"
+  },
+  {
+    "title": "yanzaocheng/copy-claude-code — claude-pro: a Claude Code style agentic coding CLI for any Anthropic-compatible API",
+    "url": "https://github.com/yanzaocheng/copy-claude-code",
+    "source": "GitHub",
+    "time": "2026-11-23T05:51:36+00:00",
+    "meta": "0 ⭐"
+  },
+  {
+    "title": "adityaarora0604/ContentStudio — An AI-powered platform that transforms a single source (TXT, PDF, DOCX or text) into multiple formats, including executive summaries, LinkedIn posts, X threads, advisories and presentations. Built using React, FastAPI, Python and Anthropic Claude API, it leverages structured content understanding and output validation to simplify content creation.",
+    "url": "https://github.com/adityaarora0604/ContentStudio",
+    "source": "GitHub",
+    "time": "2026-11-23T05:10:32+00:00",
+    "meta": "0 ⭐"
+  },
+  {
+    "title": "Human-readable reconstruction of the Alpöge/Claude RH argument",
+    "url": "https://github.com/jimjamzola/RH-Alpoge-Reconstruction",
+    "source": "Hacker News",
+    "time": "2026-11-23T02:55:06+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "yuting0624/antigravity-for-claude-code — Claude Code plugin: run the Antigravity CLI (Gemini) as a collaborating sub-agent with intelligent model routing across the SDLC. Community project; not affiliated with Google/Anthropic.",
+    "url": "https://github.com/yuting0624/antigravity-for-claude-code",
+    "source": "GitHub",
+    "time": "2026-11-23T02:46:02+00:00",
+    "meta": "520 ⭐"
+  },
+  {
+    "title": "mars-base/hi — Transparent multi-backend proxy for Claude Code — Anthropic, Google Gemini, OpenAI Responses, DeepSeek, MiniMax, GLM, Kimi, Qwen, MIMO & more. Hot-switch mid-session, no restart.",
+    "url": "https://github.com/mars-base/hi",
+    "source": "GitHub",
+    "time": "2026-11-23T02:10:47+00:00",
+    "meta": "3 ⭐"
+  },
+  {
+    "title": "Possible quantum attack find by Anthropic on RLWE problem",
+    "url": "https://twitter.com/letonyo/status/2124535989779505271",
+    "source": "Hacker News",
+    "time": "2026-11-23T01:17:49+00:00",
+    "meta": "2 分"
+  },
+  {
+    "title": "Show HN: Taskcue – see which of your Claude Code and Codex sessions need you",
+    "url": "https://github.com/taskcue/taskcue",
+    "source": "Hacker News",
+    "time": "2026-11-23T00:52:02+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "Glimpse – Generative UI for Codebases in Claude Code",
+    "url": "https://github.com/svailla4/glimpse",
+    "source": "Hacker News",
+    "time": "2026-11-23T00:27:06+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "Show HN: Run Mult AI Agents (Claude, Gemini, etc.) as a team of bees, maids",
+    "url": "https://github.com/ericwang915/agent-hive",
+    "source": "Hacker News",
+    "time": "2026-11-23T00:22:01+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "You couldn't have proved the Riemann hypothesis on a $200/month Claude/GPT plan",
+    "url": "https://greyenlightenment.com/2026/11/20/the-riemann-hypothesis-and-the-industrialization-of-mathematics/",
+    "source": "Hacker News",
+    "time": "2026-11-23T00:17:57+00:00",
+    "meta": "6 分"
+  },
+  {
+    "title": "\"IDEs kind of faded away\" – Nadella on VS Studio, as Claude Code takes the lead",
+    "url": "https://www.windowslatest.com/2026/11/23/the-thing-that-hit-us-satya-nadella-admits-vs-code-faded-in-six-months-after-a-decade-on-top-because-of-claude-code-and-some-developers-say-theyve-stopped-opening-it/",
+    "source": "Hacker News",
+    "time": "2026-11-22T23:13:10+00:00",
+    "meta": "5 分"
+  },
+  {
+    "title": "The Brother-Sister Duo Who Want to Keep Anthropic Weird",
+    "url": "https://www.wsj.com/tech/ai/anthropic-dario-daniela-amodei-siblings-ipo-be84ad11",
+    "source": "Hacker News",
+    "time": "2026-11-22T21:37:55+00:00",
+    "meta": "2 分"
+  },
+  {
+    "title": "How much can I hand to Claude and still own the feature?",
+    "url": "https://garybake.com/how-much-can-i-hand-to-claude.html",
+    "source": "Hacker News",
+    "time": "2026-11-22T20:04:39+00:00",
+    "meta": "2 分"
+  },
+  {
+    "title": "How to safely work with business data in Claude",
+    "url": "https://roow.work/blog/claude-and-your-business-data",
+    "source": "Hacker News",
+    "time": "2026-11-22T19:20:12+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "TSMC acquires 0.03% stake in Anthropic for US$500M",
+    "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/20/2003868042",
+    "source": "Hacker News",
+    "time": "2026-11-22T17:50:39+00:00",
+    "meta": "7 分"
+  },
+  {
+    "title": "Tend. one local page for all your Claude Code sessions",
+    "url": "https://github.com/Geekgineer/tend",
+    "source": "Hacker News",
+    "time": "2026-11-22T17:28:24+00:00",
+    "meta": "3 分"
+  },
+  {
+    "title": "Show HN: Type prompts directly in terminal shell to kickoff Claude and codex",
+    "url": "https://github.com/mquan/llmao",
+    "source": "Hacker News",
+    "time": "2026-11-22T17:03:28+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "Show HN: Relaticle, an open-source CRM that Claude and ChatGPT can work in",
+    "url": "https://github.com/relaticle/relaticle",
+    "source": "Hacker News",
+    "time": "2026-11-22T14:59:49+00:00",
+    "meta": "2 分"
+  },
+  {
+    "title": "Honey, We Have Claude at Home",
+    "url": "https://yudhanjaya.com/docs/experiments/local-llms-experiments/",
+    "source": "Hacker News",
+    "time": "2026-11-22T14:14:58+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "Did Anthropic and its bankers get a key call wrong after IPO?",
+    "url": "https://www.ft.com/content/d501198c-14a4-4b96-8880-c3997545902e",
+    "source": "Hacker News",
+    "time": "2026-11-22T13:35:29+00:00",
+    "meta": "3 分"
+  },
+  {
+    "title": "SpaceX and Anthropic Ran an Unusual IPO Process",
+    "url": "https://www.reuters.com/world/like-spacex-anthropic-ran-an-unusual-ipo-process-chafing-some-bankers-2026-11-22/",
+    "source": "Hacker News",
+    "time": "2026-11-22T12:44:51+00:00",
+    "meta": "9 分"
+  },
+  {
+    "title": "Show HN: NestDaddy Memory, one memory shared by ChatGPT, Claude and Cursor",
+    "url": "https://nestdaddy.com/memory",
+    "source": "Hacker News",
+    "time": "2026-11-22T12:37:28+00:00",
+    "meta": "3 分"
+  },
+  {
+    "title": "Ask HN: Where the company's employees launch the tools that Claude created",
+    "url": "https://news.ycombinator.com/item?id=50598355",
+    "source": "Hacker News",
+    "time": "2026-11-22T10:47:34+00:00",
+    "meta": "3 分"
+  },
+  {
+    "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
+    "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
+    "source": "Hacker News",
+    "time": "2026-11-22T08:57:34+00:00",
+    "meta": "945 分"
+  },
+  {
+    "title": "Qlaude – Claude Code against your own model server",
+    "url": "https://github.com/trail-openers/qlaude",
+    "source": "Hacker News",
+    "time": "2026-11-22T07:20:04+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "Ask HN: Is Anthropic being public better or worse for your org?",
+    "url": "https://news.ycombinator.com/item?id=50597005",
+    "source": "Hacker News",
+    "time": "2026-11-22T06:59:40+00:00",
+    "meta": "8 分"
   },
   {
     "title": "The Alpöge–Claude proof of the RH explained for the Riemann zeta function [pdf]",
@@ -54,6 +243,13 @@
     "source": "Hacker News",
     "time": "2026-11-22T03:15:16+00:00",
     "meta": "2 分"
+  },
+  {
+    "title": "goodmai/basalt — Turn your Mac into a local LLM server: MLX on Metal, OpenAI + Anthropic API + MCP, pure Swift. Point Claude Code at it.",
+    "url": "https://github.com/goodmai/basalt",
+    "source": "GitHub",
+    "time": "2026-11-22T03:14:56+00:00",
+    "meta": "6 ⭐"
   },
   {
     "title": "Bryan-Rose/fedora-claude-repo — Unofficial, self-built Claude Desktop RPMs for Fedora. Not affiliated with or endorsed by Anthropic. Use at your own risk.",
@@ -67,14 +263,7 @@
     "url": "https://www.bloomberg.com/news/articles/2026-11-21/wall-street-asks-what-can-save-ai-trade-after-anthropic-wipeout",
     "source": "Hacker News",
     "time": "2026-11-22T02:27:39+00:00",
-    "meta": "7 分"
-  },
-  {
-    "title": "Anthropic's $2 Trillion IPO Questions AI Returns",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZk5DTlk1MG9TUTMyOThsVVFKNFc3SG56QS1WMm5mdDZJWk1pTWRJWk1sVnlqSzREdDByVFVXd3JDdkxUR3FFWjNFZFMzNGJqZlZ3UlVsZ1JienhzTVdCVVVLZEFTd05hNGxzbGhidHhvLTRDWFFXSGpNUmVHd0tTQV9DUEJ2NFVuNmJ5d3d3?oc=5",
-    "source": "Google News",
-    "time": "2026-11-22T01:39:45+00:00",
-    "meta": "조선일보"
+    "meta": "10 分"
   },
   {
     "title": "Claude Watermarks Your Words, and You Can't Check Them (Yet)",
@@ -89,13 +278,6 @@
     "source": "Hacker News",
     "time": "2026-11-22T00:59:13+00:00",
     "meta": "1 分"
-  },
-  {
-    "title": "Claude AI Workshop: Free, Paid, and Official Formats (2026)",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQXzJkRmJ5SG9Ial9xRVRpWW00bW4wQV9Rb2lpZ0Z6bEdwUXBRaXhWZWNiT2ZzcjhERmJvMWNub3NxamY3ek1xMUdQTFFVOE9mbF9jQ2NFM1VEa3U1LUtBME5RVlFMRlBKUkZCSExWNkxReEZ0Rk80WjVGN3B3dDFZemxIUmdSUjZRMVJQSXNIaw?oc=5",
-    "source": "Google News",
-    "time": "2026-11-22T00:00:00+00:00",
-    "meta": "explainx.ai"
   },
   {
     "title": "Anthropic Claude down: Why it said it was unable to authenticate code",
@@ -119,46 +301,11 @@
     "meta": "1 分"
   },
   {
-    "title": "Lean groups certify Claude-assisted Riemann hypothesis proof from Anthropic",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONlA3YmE1SENKMHdqY2MwSEVFRFQ3eW9URjRhTW83QjNCN0U3SUhweC1vTGhfYml6SG9Sc19wVHVhY1VobG9NLVM4V29Ca2QzMnByUjh0clFFOGhFSE9XcVVfNUxlVTdnRTE3ak5oYzd0alQ4QkV3NUYydFIxYXBOWEhtblhQM25NRDY4czBDMHE5VUQxc1B6N3Q3eXNoazk0TE9PbG13?oc=5",
-    "source": "Google News",
-    "time": "2026-11-21T22:23:08+00:00",
-    "meta": "Startup Fortune"
-  },
-  {
-    "title": "Anthropic’s Levent Alpöge claims a Claude-assisted proof of the Riemann hypothesis",
-    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAtanMyOVRpbzZVaVYwVVJJbnVmMjRDT0tGX1hSbUE2QXlQTDB6Sm05UUNXSXdRbHE0TFdUeGdXbXdLS3R0Y1poSA?oc=5",
-    "source": "Google News",
-    "time": "2026-11-21T22:04:38+00:00",
-    "meta": "Digg"
-  },
-  {
-    "title": "Anthropic mathematician says AI helped solve famous math problem",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOVZLMmVVWDlKV1hlN1c4MGNyRU1lbS1zSm8zUUYxWVdHZnYzTDRRcjBHejIxdld5NnJyVHl0TlVKeDBRQTdsY2c1dU41ekpyX1V4c1dGMjZiVWtZWGU2elNxdU5Nb1J5N2dubk5ZSXVlQ2hyU3JiNGVrb1l1MDl3SDNiN3BPOXlWeEs2dk9SSFAwT1NheGl3MEphYS0wQ0FpZ3FZ?oc=5",
-    "source": "Google News",
-    "time": "2026-11-21T21:52:00+00:00",
-    "meta": "USA Today"
-  },
-  {
-    "title": "KuchinashiYume/Memorive — Windows desktop app for reading papers with AI: ask questions across your papers and web pages, and open every citation at the page it came from. Supports cloud APIs, CLI tools and local models. Developed with OpenAI Codex and Anthropic Claude Code.",
-    "url": "https://github.com/KuchinashiYume/Memorive",
+    "title": "marcmayol/shiori — Local proxy in front of the LLM APIs (Anthropic, OpenAI, Gemini): cuts cost and latency without losing quality. Works with Claude Code, Codex and their subscriptions.",
+    "url": "https://github.com/marcmayol/shiori",
     "source": "GitHub",
-    "time": "2026-11-21T20:16:39+00:00",
+    "time": "2026-11-21T20:05:53+00:00",
     "meta": "0 ⭐"
-  },
-  {
-    "title": "Anthropic's Claude AI Credited With Cracking A 166-Year-Old Mathematical Prize Problem Worth $1 Million",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTDZXVE1hdldnRUl0S0RvWjlCZXdCby1GRlRoZjhLTU9ucDBXSnVTMl9jdVJqRG9kUVoyX3FjaGJFQW9XQ3IwTFUxZUxQSDFJNDNvSXFkN010NHZTU0Y1VjZNbWZ1aWRhWmJiOVo1LUk3aDRGUTFDY2pHVTA5QWV5aE15OTk2ek9Lb3lVbHVJc1U3bGRzUHdiWGJqOHlOLS01aUdwcjcwdG5GYTIzY3hmSzAwOWJEbDNmMC1YRDJrUmctMWFsTlJaajFkamRxY2RNeGg0MkVhLXhKMDR5RmM0OTBhUU4?oc=5",
-    "source": "Google News",
-    "time": "2026-11-21T19:50:00+00:00",
-    "meta": "Foreign Policy Journal"
-  },
-  {
-    "title": "Anthropic mathematician says Claude helped solve a 165-year-old mathematical mystery",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNYVJCOWRkZnRsenJPQmJPQTlnNVNWQ0N5NG9hdzN6NWMyalJmUHVGVzcxajZPWU9McjJ3enVIbjhFTGQ0OFpZY3VBUHlIckIyQnFLWEJzZ2hxT1VHWmotamtoZG1CVDg?oc=5",
-    "source": "Google News",
-    "time": "2026-11-21T19:49:00+00:00",
-    "meta": "CTech"
   },
   {
     "title": "Claude: TV Repair Man",
@@ -168,25 +315,11 @@
     "meta": "5 分"
   },
   {
-    "title": "Anthropic PBC (ANT) Claims Claude Solved The 167 Year Old Riemann Hypothesis",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcWF3QXhiS19OdHJOa3AwTHY4akQ5Wks2ZDNSbDV3NW1SRE1EQ2c1QXQteHUwMERhVmlNZDBEV3o4SU1LXzZ5YkRuVjkzMHdqNW1LLWZnSkItM2owNVRMNDRncjFodlhBcVl0d0x0SzJGSElUMzlNaFg0a2NpZFhOdm1meEhCTmlDaGU2RlVkbjFWT2hQQmF1UW55X252ajY4M2lNV2ttRGxjLTRCVEdsWktnN0p5clpMZ1Z3QUhuWV9rMjRPUW9oQWVFWdIB0AFBVV95cUxOeElGQW5fcDRSYXVwUjVodmlValB0a0liN3dNNVFvS1NKdmZoOVdJNEh1Ui12NDlUakx0LUVqeGliNXNPRGs5VVNOeS1DN29PN3kyNjN1cjMzUHNnc1lBZ1JTSmNvTTNwWFV2cWVITDVGOUUyMlpDQW93WXU0VDBHazlqd3dXcFVvM0VFcUZrekt5R1NKa0xjS0Y2Qll0Qm1DUEhQb29CRzVoYjRVbUF5Ry1INVFfNEFqMWRKbGdPQThJb095UmRXNmlEREY4ekVv?oc=5",
-    "source": "Google News",
-    "time": "2026-11-21T18:11:51+00:00",
-    "meta": "Simply Wall St"
-  },
-  {
     "title": "Show HN: Compare how codex and Claude Build a procedural octopus jar escape",
     "url": "https://keepplain.com/b/build-a-procedural-octopus-jar-escape-in-threejs/vs/build-a-procedural-octopus-jar-escape-in-threejs-cjma,build-a-procedural-octopus-escaping-a-jar-in-threejs,build-a-procedural-octopus-jar-escape-scene-in-threejs",
     "source": "Hacker News",
     "time": "2026-11-21T17:14:05+00:00",
     "meta": "1 分"
-  },
-  {
-    "title": "Anthropic Mathematician Claims to Solve Riemann Hypothesis With Help From Claude",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMU96R3pxbVo0NDIzSUl5Szd6T0VkZzRUY1F3RE9NUnRPWU1tbnBRZkVPOWNDclpHX3hUTXo1QndXdENHb2Q1cFU2WnVwLWp0eG00dDFWcTBNR042Y3NFdUdtZGY4ODZUSnRTMFZGUnNFNFYyRGdvaHJCdVNra2k0T2NTeDZnbTdHcE83WQ?oc=5",
-    "source": "Google News",
-    "time": "2026-11-21T16:52:00+00:00",
-    "meta": "The New York Times"
   },
   {
     "title": "Parallel Code: Claude Code, Codex and Copilot Agent CLIs in Parallel Worktrees",
@@ -196,53 +329,18 @@
     "meta": "1 分"
   },
   {
-    "title": "Two groups verify mathematician’s claim that Claude helped prove mathematics problem",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZjl5ODZTYXRNU2pfRmhEdnR0ckVzdE9iVVhrX3ZmZzZTMl9acTJENHAyUUFJazdRNGw1a2pES2pjWEpuTG1qTmtfNjBCd1NTQkxXb0c0X2pwSzZtNDJpWS1HbUR6aU5PUC1Gc1N0cXNEZEV5cTd2ZnYtWk9oWU95d3lERkRUOHdSQXRFSTY2OUllVktJenpTODQzU2g?oc=5",
-    "source": "Google News",
-    "time": "2026-11-21T16:39:00+00:00",
-    "meta": "The Guardian"
-  },
-  {
-    "title": "Anthropic Worker Claims to Have Solved Riemann Hypothesis With Help From Claude",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNGIwdS1yaXpvQVR5Uk9kbXRRLWZYdFJrM21pTTk3NEk1cnl6cnp3cTl3Yl9yTGloVmdNbU1KcHFvdzlQdUhMWmtZcFpmZW1vRXhSdl9ZOFhLX1Z6ZXVwZ2FINktGcG1kYWNrZlJoXzZkT0dNOG5OOVF3YzhHME5rb2RVTHA5dWx4bU1KaTczd2VtT1R5RVdUb245ZlhrR2llcjNBX3BIMTNqT3ptNDBCZA?oc=5",
-    "source": "Google News",
-    "time": "2026-11-21T15:56:53+00:00",
-    "meta": "Broadband Breakfast"
-  },
-  {
-    "title": "Anthropic Claude AI Predicts a Wild Chainlink Crash for 2027",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORTZmTndCMHNzcUJjMWdSZ3hlUXRMOGZZQkF3VmZHNFlfaVpMYXNTZEhsOEhicGpQYW9RamVEaGxpM0o1V1lhRWxvUE9xOXlMcWlLZkQzRjloQ3FKLV9OT3BBWlJPZWstbW9Zak1qMk04RGE1Wi1LeEpKa2FqdGJ6dUxmSDFzazZpbU9BVXNiUmxQYVN5SXZGMF80MzkxUkU?oc=5",
-    "source": "Google News",
-    "time": "2026-11-21T15:22:30+00:00",
-    "meta": "Yahoo Finance"
-  },
-  {
-    "title": "Anthropic worker claims to have solved a Holy Grail of math problems with the help of AI",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xNEdGZ2NVWW5vN181WS00bHpZZ29jQjd6TVZEb0FvREdoTHJwV2ZYYVZBMTBTbTFhQjRIX3ZEOVhVdVFaNGt2aGRtZnRoWXljaHg3ZmdfRGREeHVWaGE3RC1sWGFVYTRkNXVqaGtB?oc=5",
-    "source": "Google News",
-    "time": "2026-11-21T15:10:40+00:00",
-    "meta": "CNN"
-  },
-  {
     "title": "Show HN: agent-mcts – Monte Carlo tree search on top of Claude Code",
     "url": "https://github.com/natsu0529/agent-mcts",
     "source": "Hacker News",
     "time": "2026-11-21T13:53:08+00:00",
-    "meta": "14 分"
-  },
-  {
-    "title": "Anthropic worker claims to have cracked unsolved math problem with the help of AI",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZHZpV0ZhcThmQU5VblZrMGtINkJsX0VPb2RnaWd6QUdWcEVZX3NKalRjMk0yeGo3cEtVeWpHbHE2WE9FM2k2QUdhRl9NcmJBN0FXOEJ2NjhrRzB3d0I5ZEtaZ0FsSlRPWXFLQmhQMzg3MldmM2ZaZTBzdjZEbUptTHp6bU9VU0dHRU5ZdXRHVDM1T2o5RXlrVkJVNkp6ZHQzdUFvQTZZc2E?oc=5",
-    "source": "Google News",
-    "time": "2026-11-21T13:10:29+00:00",
-    "meta": "The Boston Globe"
+    "meta": "16 分"
   },
   {
     "title": "Anthropic's IPO bank closed position meant to stabilize stock",
     "url": "https://www.reuters.com/markets/us/anthropics-ipo-bank-closed-position-meant-stabilize-stock-removing-source-2026-11-20",
     "source": "Hacker News",
     "time": "2026-11-21T12:43:24+00:00",
-    "meta": "32 分"
+    "meta": "35 分"
   },
   {
     "title": "The Blame Game Has Begun over Anthropic's Turbulent Trading Debut",
@@ -252,46 +350,11 @@
     "meta": "6 分"
   },
   {
-    "title": "Anthropic researcher says he used AI to solve math's greatest riddle",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUnB5dlFHb1BpVjhJTnhMa2QxdHAxNjhEM1FwT1lONWV4bFJiX3hjV2ZsVE51WjlkOWh1RGZYU2ZVam9OVVB3T1oyWDRKYlQxcGhWaXV5WTR3SENfdGtVdWkxTTk0TmpHOGRhbTB6VVFkeDA2T0tHb1p2R2RMTjhUN3JIMFdXMXBUazd6b1A0ZGNNTDFrWFpZ0gGXAUFVX3lxTE85V0xZdUNTdG9weTdhbVZKUEprVlREZUNUSk9seFVuY1VXNFNsN0NJWDRuQWZNaUFEeFJGeUs3b0pjOUpGQWVUaGR3VFRYaE9BdUp1NkE2X1BXS2dYQkJrRE5qenVOU3lvZTNUY29GOFFnbTJYMXo1VmNTQTVVQXloVVRJYTBmamIzM0lxNE8teGVsalJVNGc?oc=5",
-    "source": "Google News",
-    "time": "2026-11-21T12:12:49+00:00",
-    "meta": "DW.com"
-  },
-  {
-    "title": "How Claude became Anthropic’s $2trn king of the bots",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc2MxQ3F4S2labHVnaVJQX3NSSzhRLUZ1dHVtX3Y1QjV4NHo4SHpjR0F0UnNCLWdNSTBvZktIVmFnYjlVSU1mS2J3OE1jU20wd21pNC0zT0ktUjIxS0tVOTF4V0xSNjAtNVBWdmVLYXZ1Rk1sUmVINDdXZmRQa3g1eWxLY3VmWFRrZmJqUVp0MkxqaEtjY0tYR2hsbndkTDA?oc=5",
-    "source": "Google News",
-    "time": "2026-11-21T12:00:00+00:00",
-    "meta": "The Times"
-  },
-  {
-    "title": "Hours after Anthropic claims a Claude proof of the Riemann hypothesis, Stanford releases an all-human competing draft",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUGJqSjZWaXNISk8tTE9CM0d4czdubmlPOW4zQjNBTG51X0drbzlBSGl2Mkx4NHdCS0RtWmhNSERHdm4yMkk1bGJZZnhlMzZRMVMzaGZMZTlMekJaVFNQdkpDUDMyUERoQWhhWW9QSVJIQk53eFVUa1EwdUpQUFZTSFVuemIwcWFmWlRyRl8xdm5KUDd6V2Qza3ZPM1IzbHVTRl91TFNDNDNxUnhzdXZXWk1teGcyN2RORU5xTTdHYzJZUkZLaE1ySEpraWljMFlJQV9ZR2JXcDU?oc=5",
-    "source": "Google News",
-    "time": "2026-11-21T11:19:49+00:00",
-    "meta": "The Decoder"
-  },
-  {
-    "title": "Anthropic engineer's warning about Claude Code explains why tech outages could get much worse",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZHJCVThaVWVtUkpteGlHSWR3MDRPd0lsVjJ6dTlEaGhVX1hsWVFhRW45WEdDTlNTS05iUGs3TzVrTTY4QTI3aVBrVG5CbU40Yi1sWFNYN0JPUXY0RE1TUGJ1WndpanJVbUZiOVNiV2JXbUhicno2eGludENWRmFlU3RVR0hLemhoYkVLd05PMDZzSGc1dVhHNEJYWUpvMmdyTmh0TXUzWW1icGhDRGhRZTBkN2ctSlA3ei1nMEJxRnRSYlhSRlpnMC10Zm8tODhIQjkzdjl3VEZNODNVaHJCR2plZ3drajg?oc=5",
-    "source": "Google News",
-    "time": "2026-11-21T11:00:00+00:00",
-    "meta": "Yahoo Finance"
-  },
-  {
     "title": "Anthropic's IPO raises questions about AI safety and shareholder pressure",
     "url": "https://apnews.com/article/anthropic-history-openai-dario-amodei-ipo-53fb21bd250b936d93c5c8885af8d393",
     "source": "Hacker News",
     "time": "2026-11-21T09:16:46+00:00",
     "meta": "5 分"
-  },
-  {
-    "title": "Show HN: Dotfactory – dotfiles for your Claude Code sessions",
-    "url": "https://github.com/gesposito/dotfactory",
-    "source": "Hacker News",
-    "time": "2026-11-21T08:05:32+00:00",
-    "meta": "2 分"
   },
   {
     "title": "New investors buy Anthropic shares for love of Claude",
@@ -301,46 +364,11 @@
     "meta": "1 分"
   },
   {
-    "title": "AI just cracked math’s most famous problem, says Anthropic mathematician; here’s how Google CEO Sundar Pi",
-    "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNeHFPWU9icWctcUE2eE13VVF5ODJhOTJmNTdtRjVDN3F2MDBFUnR1OWppS1BTYnRVZzFLaW9sQ3NaRjc1aWRLYlFJdmVtYlhBSTBUVFJhdGFxSVU2UUF2ZkVwOXZpUGoyalBoOUx5bURQbDNsYTlQTXZGQnpPdTVIbE81VlFscFhiN3NaMFN1Vks1eklJM1ZmZGNxdFoyREFkSzVsS0lKR1VqdFY1TzlBUWUteW5LVHJscldoUkZnc3VwNklnYlkzWmtwTFRWRGZJeC1SdEFoUEF0VGtwWmlfV0RzaVpBSnE4U1dzSmxQUVd4aFVNR19ZVWRRQWhxQzdwQjdoXy1aTXc4NGxkMFkwelExXzZMSWx0TF9INHBnV3pPQdIBpwJBVV95cUxPckFoUW90eDZoLWsyOXdKR3U3M2VZWWVZb3QzRjQ1UVpzT1RXcFFaU0lPYUdkVFhMOHJHREI0UnFVQzdRUDlsUE12SGNmUlJrNHFvZXNUMmJQdHY3eWxRRERxd1o1MlRhdzhZM3BTNmNqVUV1TXh0ZkMwLTBzUTZraTBzZ01Ib0k4VnV4akdxQWVPOFBlYTdhWF9MY2pHeU5jN2xVZUNRM0dDLUxkMXRQdHlWUHJ3dlhnZ3FNMFppTkFINUMtRGR4dmp5ODlLaEVaRHA4RkcybUd5d2EwVkpwR1h3dFFZdkVkZFBjcXdCN0IzaVp4c2ZpSFAxQllia05Teko1Y0RKX25KMEdzQWpCZmRud1RIRElvc1dhenB6UzI1MFc2RDEw?oc=5",
-    "source": "Google News",
-    "time": "2026-11-21T06:46:00+00:00",
-    "meta": "The Times of India"
-  },
-  {
-    "title": "Anthropic mathematician claims AI-assisted proof of the Riemann hypothesis",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYnhwd1IyUERONU1RclBYRDZQQi1fSXg5Z1BwWENSVG9jZzZPWjRJZFlQQVlpZkFIYUlDbkljRU9VYkpWOWo1dTdqQ0lIMzBSY0laZ3hhUVFPRDIwcTRiclNjUDgxZmxZTHpjV0J0Q3IwSnpES0Q4cHR1QlBLS0pkLUVyM0luSTFYM1JDRVRRZmxpdXJiRFdELVN0R3VmUE9qTWtyenpaVjcySmJEMmttdEJUMkstMEhRQTBILQ?oc=5",
-    "source": "Google News",
-    "time": "2026-11-21T06:40:05+00:00",
-    "meta": "New Scientist"
-  },
-  {
-    "title": "Anthropic researcher claims to solve Riemann maths problem with Claude",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON2JtMDZITjdlUzZHV0VUcE85eDBtNjR1YUNtLVdBWXR0Yk1BRWt1dmN6bmlwVjZsRFNBdUhVSWlLY3czVDBsUUNoZkVNaElfcWRiSW44WjgtYTNQbFpnNWFjTS1PR1k3a3ZWTVdnUGVTYXBmcEY1S0ZSTG10d1l1OEVTVEhGNmpzaHR4SW82N3M2S2kwZ2YtbjdQTFVHUW5vUW1RaWRVUnk1LVNYZktJeC1McjctTjZiajk1Mm43VlRsSVphUGU0X19tRQ?oc=5",
-    "source": "Google News",
-    "time": "2026-11-21T05:48:00+00:00",
-    "meta": "The Business Times"
-  },
-  {
     "title": "Don't Play Anthropic's Game",
     "url": "https://www.nytimes.com/2026/11/19/opinion/anthropic-ipo-ai-regulation.html",
     "source": "Hacker News",
     "time": "2026-11-21T05:19:51+00:00",
     "meta": "12 分"
-  },
-  {
-    "title": "Anthropic mathematician Levent Alpöge posts a claimed proof of the Riemann hypothesis made with Claude",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTGpvMEtmYWxvbXFTZlczSVdvVEtab3JhNzRDLTZlQWRHSHdQbk93d1JLSnpOR1Uxa1lseFRmeE5yX25ZM1lhcFAtbTdLQW9Ob0M3R3M0MlEtVDBmT044NHNTRGRGQkYtakxxWHkzVkhlYlkyVFlaandBQUJrc1VHMS1lUnZudHk4aWtpLURyQ3h6RVRnM0lOZXpwZWwzWFY4VWI4NmFYQUZIQUxLYmV0X1NqelZxaVN6TGZrNTk1OEs?oc=5",
-    "source": "Google News",
-    "time": "2026-11-21T03:34:00+00:00",
-    "meta": "MLQ.ai"
-  },
-  {
-    "title": "Can AI solve a 167-year-old maths problem? Anthropic researcher says Claude may have done it",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVkx0LUhWZUIxUzcxWkJ1QXhETTVwWjF1NXlleV96RTU4MUdiSlNINUFLMFdwUl9nZGdaQ2pDSUNKMGJSWVBlRzVlREl5OVQySmJBQzhOLUM2d00zRE5mS2N2WEF2NzVCR3NGemYtNmVXbmdTNmhQaVNTQk5IdDFpb3h2dENmd3puTlhiMDh5bkZ1dlRqT0I4d0xCOW1senpKUDNENkU4LXROTHBiZllTSG80c2V1SDlxSkR1VVpBVDFKdHR4akVIRtIBzwFBVV95cUxOb04zWlI1MjFqX3J4ZHEyVGVVVDRwb1JrTTBiUHdxLUdGeXFSZjEyZ1dOY003b29HTTNES0gzLXBkTWFNRXFLY2Y4STIzU19TWnd2Ni1MQUFtTnc1REVJaWVpOXJraUt5QlBwSHh6THBvN09pS1ljVFVtMkZUZUQ1UG05Z2JIb1hkWUZhQWl6S3Z5dVNIRnQ4SzY5TGdRMkpQNWpoX0JVX01PMVlUblRKem0zNmdkM0hQZEg1MERidWlRRVpDWnRSUFNteGhBQW8?oc=5",
-    "source": "Google News",
-    "time": "2026-11-21T03:20:43+00:00",
-    "meta": "The Indian Express"
   },
   {
     "title": "Anthropic mathematician claims to prove Riemann hypothesis",
@@ -350,39 +378,11 @@
     "meta": "2 分"
   },
   {
-    "title": "Anthropic’s Claude AI claims breakthrough in 150-year-old math problem",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZy1xRGVzZG5sdXh3T0prTm5rdFJwMHhDVjdhdzc3alZQZlpJNFlNeHVmOUJnOURrYmlPNnk4akdRdFJEZDJ0cWxhdTYxMkViSTY0ZnM4b1FoMnFOdGhYWUVfMUw1R1V3RlBud2VfVFVrSXdvZWtPWmpaUlFSTmdMTmF4MWJTX0prWWw0LUpETTg0SXN1NzR5WVJnbTB6V3lwWGlTU1ZMOTVrU1RYRDZUb0dqQVp3b3ZBQnRuemd3?oc=5",
-    "source": "Google News",
-    "time": "2026-11-21T02:07:21+00:00",
-    "meta": "Investing.com Nigeria"
-  },
-  {
     "title": "Anthropic's IPO bank closed position meant to stabilize stock, removing support",
     "url": "https://www.reuters.com/markets/us/anthropics-ipo-bank-closed-position-meant-stabilize-stock-removing-source-2026-11-20/",
     "source": "Hacker News",
     "time": "2026-11-21T01:30:48+00:00",
     "meta": "3 分"
-  },
-  {
-    "title": "Anthropic mathematician claims Claude helped prove the Riemann Hypothesis",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pT1V6eU1hZjVMZHEydGtpZzhoWVFnVEVZbGhnc0dvVlg3OFRnbWZEMXJzeDFrSmh2T0x2YmgySlZBWDd6bzN3Qm9ZOURvSkxnaGJxbGs5VGg?oc=5",
-    "source": "Google News",
-    "time": "2026-11-20T23:57:45+00:00",
-    "meta": "TRT World"
-  },
-  {
-    "title": "In a year of AI solving maths problems, an Anthropic worker says he may have cracked the biggest",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Bb1piT1o1MksyOHJFX1Z2WXM3WVpqcDNGd0czODZyN1Iyd1JYRmlTWDFPWmxNSlFmeWRuQWFvNTBDcmRseWtHR05FMlg2XzV0Ny1iazhwdlFKaXpqQkE?oc=5",
-    "source": "Google News",
-    "time": "2026-11-20T23:08:57+00:00",
-    "meta": "BBC"
-  },
-  {
-    "title": "Has Anthropic’s Claude Solved the Riemann Hypothesis? Inside a Potentially Historic Mathematical Breakthrough",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa1pYaVFOc19XT05MaGQ4a3VDTlE2Q0o3SmdEY2lxNWNlNzZELW53Rkd5ZXd4MUZLX0Etd19MMVpYXzVicWNTZ0lGWkozVkRWU1NDcTBfd2VFTUVvbVJDWVVOMkxqOEM2ckwzNWhpT3BJdmxhQnVhMU1ZUnFRa2QteWNaVTdudWVqSHdMalN4amFkZk5EWTdnM1VaS0ZlYzNGUDlXM0RyRGJYMjEtTDN3UGNaS214QkpWdGVUUS1uTjlkNmNFa29lZ1UtdWxyYnNONXc3S0xMcXg?oc=5",
-    "source": "Google News",
-    "time": "2026-11-20T22:56:32+00:00",
-    "meta": "Rebellion Research"
   },
   {
     "title": "Why Anthropic's blockbuster debut didn't ease Wall Street's AI fears",
@@ -392,31 +392,31 @@
     "meta": "3 分"
   },
   {
-    "title": "Claude Claims Historic Math Breakthrough One Day After Anthropic IPO",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5BcUpoNWJPdGpzVUl6bXA1TW0zMFdycGxueDM3aEd1c2c4TmFWeGNHMzh5TGtHVkE1RGw0UXZZd2NiUmZUN2htVVZncHlZbFZ6OFV3c2lYUUdyQmlIbnVmbWtreHB3LTB6WFp5dFk4OVFmX1l1Z1IxMGp2RlNRZw?oc=5",
-    "source": "Google News",
-    "time": "2026-11-20T21:36:02+00:00",
-    "meta": "Decrypt"
-  },
-  {
-    "title": "Anthropic Researcher Claims AI Has Solved Math’s Greatest Mystery",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT0tWdWs1Z04zbnI3OHkyWkRoQ3dYZDNiQVhhMXpNUmllUjhFQ1Q3M09qTWR3T0hfMUh0S3F1ZjNackRSeHY3eWRNa01ONFE0Q1h6R3ZpWjEzT29fRGIwVXdwZm84ekZjeTc1Yks0cll2YzVJSnZjd3JiNlJVT3RoRF9XaXRnRkY4SG1BN09sRHdXVmdXODJUWUV1OA?oc=5",
-    "source": "Google News",
-    "time": "2026-11-20T21:35:30+00:00",
-    "meta": "Gizmodo"
-  },
-  {
-    "title": "Anthropic researcher claims to have proven Riemann hypothesis using Claude",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa3djZGxrMkxtN253TUtiMXU0VU9qZDllb0dvOVVuUXNGRGhsVTZ5WmM3WktBcERoVkJvMXBKVlp2UEFuMmoybzRseHprQlE1Ym1aaTNLenFUX0U4MUljcUkyLVdlMjE2MUg0WkV4bVBjMEt4Y1p4QVR4aTQyY1VlSlk5TEhGT0k5UFVKX0p3bVYzQUp2ajg4cUs1MVZieTZsVUNDSFpORk90cFNyQWd0Xw?oc=5",
-    "source": "Google News",
-    "time": "2026-11-20T21:28:00+00:00",
-    "meta": "SiliconANGLE"
-  },
-  {
     "title": "Anthropic's IPO Bust Deepens $4T AI Wipeout on Wall Street",
     "url": "https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90",
     "source": "Hacker News",
     "time": "2026-11-20T21:18:46+00:00",
     "meta": "66 分"
+  },
+  {
+    "title": "AI Trade Fears, Anthropic IPO Aftermath Prompts Tech Selloff",
+    "url": "https://www.bloomberg.com/news/live-blog/2026-11-20/markets-turmoil",
+    "source": "Hacker News",
+    "time": "2026-11-20T21:04:20+00:00",
+    "meta": "4 分"
+  },
+  {
+    "title": "Anthropic's Alpoge claims Claude found Riemann proof",
+    "url": "https://thecondia.com/anthropic-alpoge-claude-riemann-proof/",
+    "source": "Hacker News",
+    "time": "2026-11-20T20:02:35+00:00",
+    "meta": "4 分"
+  },
+  {
+    "title": "Anthropic is not living up to its ideals",
+    "url": "https://so8res.substack.com/p/anthropic-is-not-living-up-to-its",
+    "source": "Hacker News",
+    "time": "2026-11-20T19:35:04+00:00",
+    "meta": "8 分"
   }
 ]
