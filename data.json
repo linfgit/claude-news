@@ -1,44 +1,275 @@
 [
   {
-    "title": "cziorvis-commits/carry-on — Keep a MacBook awake with the lid closed only while Claude Code is working, then sleep. Approve prompts and start sessions from your iPhone via Remote Control. Clamshell mode without a display, heat and battery cut-offs, root watchdog. Plain macOS shell scripts. Not affiliated with Anthropic.",
-    "url": "https://github.com/cziorvis-commits/carry-on",
+    "title": "hesreallyhim/awesome-claude-code — A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
+    "url": "https://github.com/hesreallyhim/awesome-claude-code",
     "source": "GitHub",
-    "time": "2026-12-12T14:23:48+00:00",
+    "time": "2026-12-13T12:52:41+00:00",
+    "meta": "59953 ⭐"
+  },
+  {
+    "title": "swisoft-gmbh/context-meter — A Claude Code mod that draws one row under the prompt: model and effort, context used and left, usage limits with a forecast, room before auto-compact, and the prompt-cache countdown. Not affiliated with or endorsed by Anthropic. MIT",
+    "url": "https://github.com/swisoft-gmbh/context-meter",
+    "source": "GitHub",
+    "time": "2026-12-13T12:47:46+00:00",
     "meta": "0 ⭐"
+  },
+  {
+    "title": "promptfoo/promptfoo — Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.",
+    "url": "https://github.com/promptfoo/promptfoo",
+    "source": "GitHub",
+    "time": "2026-12-13T12:37:53+00:00",
+    "meta": "28316 ⭐"
+  },
+  {
+    "title": "vramirez/claude-desktop-fedora — Build a Fedora RPM of Claude Desktop from Anthropic's official Linux .deb (unofficial; ships no Anthropic files)",
+    "url": "https://github.com/vramirez/claude-desktop-fedora",
+    "source": "GitHub",
+    "time": "2026-12-13T11:55:03+00:00",
+    "meta": "0 ⭐"
+  },
+  {
+    "title": "valentin-vp-tech/chatbot-ia — Un assistant conversationnel branché sur l'API Claude d'Anthropic, intégrable sur n'importe quel site, même 100 % statique, sans jamais exposer la clé API.",
+    "url": "https://github.com/valentin-vp-tech/chatbot-ia",
+    "source": "GitHub",
+    "time": "2026-12-13T11:48:28+00:00",
+    "meta": "0 ⭐"
+  },
+  {
+    "title": "Claude AI PEPE Price Prediction: $0.000035 Peak Scenario",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORFlvN2RVMi1Dd0JXMzlWQUduY1Y4RF9MUnNzanhkaUxIWVdfQW9ZT1VqelpjRnJjclpnbVJCbXJzbmZUWjhURmpyTm9UVWtJaXc5Y3BlZVJKMUNoZ0dfRmxMYzcxMDdrcGtLU3dNYnBOMENhSmIxdFBVT2N4VmtrQw?oc=5",
+    "source": "Google News",
+    "time": "2026-12-13T10:33:55+00:00",
+    "meta": "Cryptonews"
+  },
+  {
+    "title": "Anthropic CEO Dario Amodei turns to Claude for business advice, says final decisions must remain human",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPN2RkWXFscmU4VmJwVVhRaWEyTnJWN3ZjSjk1NUR5NDBQekgwckQwYnZsOW8ySDJwbEpOeWtWY3JQTDg1b3FUUEV3T0Y0VFB0ZEloSVN0bDlPNlQ2SU16SjZJbHRwSG5Ub3N3djBidmpLUlFYcGt1Q2dzZEhCdEp2UmMzdHE2b2JpVjh6SFdnN0dGam5LOWd0MUZfd0xsSE5sdTZWTEpkSUJSSUVkVUZtVWR0Y2pmSnBSWm1TbDVYb0Nvd0NmdXV6T1NDd0RhUXZLMlRHb09vajM5ZEdwSXRrT0ltbnE3bzZYNlHSAe8BQVVfeXFMTXhTMWhxVmZTZmxkeW5Vd05GejJOTzVpeGE3eVc2WVhPRGdhM0Z1eDBpTzB4ckxLTHpMN2JYQWd5R21MQXZEVUJja1ppQXpLcGcyNVRmQ2NtZ1g1WmhJYWlkdnZWdTFpMWxDNFVNdW5EeVV3dG1HWTNaZmRxNDM4TlUwOUFTZEUzVTIxT19WUzViUGVfczQyclk5c0xjMW13Q3dDQXVUZ19HcXN6RzhDLVlnS3Y2ZTlwaU1INlNVaUtvdFNUVzhPU0dha2ZnNUVwTEFJM3g2T2lLX0NPUmQ4WHNKS1dWN0NXVXEwbmtUWTg?oc=5",
+    "source": "Google News",
+    "time": "2026-12-13T10:31:02+00:00",
+    "meta": "Storyboard18"
+  },
+  {
+    "title": "eomecon/xylem — One local gateway for multiple LLM vendors. Claude Code, Codex and other agents connect directly, with OpenAI, Anthropic and Responses protocols translated automatically.",
+    "url": "https://github.com/eomecon/xylem",
+    "source": "GitHub",
+    "time": "2026-12-13T10:12:02+00:00",
+    "meta": "2 ⭐"
+  },
+  {
+    "title": "Anthropic's \"Claude Duet\": Cloud-Resident Agent Handles Payments, $1,000 Per-Transaction Cap With Approval Requirement",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BTU9YZkF5bjFqRjEySElTR09JeU12UVRnSjJqY1gwbjN5V3EtcWJ0MDhlZlI4MGFNTk1TZWZ4ZmQ5Y0pveG1CRHhmdElMaC05TjBQT0x1WFJ3QWstMzFlbktybW9wVHJHeXU1cm04V1laa1dFSnc?oc=5",
+    "source": "Google News",
+    "time": "2026-12-13T09:35:00+00:00",
+    "meta": "BigGo Finance"
+  },
+  {
+    "title": "Anthropic bans cryptanalysis use of Claude across all customers",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZWNWcWVsN2pjU2ppdDRMdWJnajFxaFJ3ODlzUE9FTnh6WjUzeWh4bjUxUlRxRnZ4czk4OHZKQWZoMlJaQTVjUG9tSmo0WE96NHJScVdSdXR4SF9jUGk1a0FnYnlGS3V1THdkM2Q1ZllTZFBIa3ZmTGVueEl0ZWpON2lBQkZLTGlnblBMcg?oc=5",
+    "source": "Google News",
+    "time": "2026-12-13T09:17:44+00:00",
+    "meta": "MLQ.ai"
+  },
+  {
+    "title": "Math war erupts as OpenAI undercuts Anthropic proof claims",
+    "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/",
+    "source": "Hacker News",
+    "time": "2026-12-13T08:13:05+00:00",
+    "meta": "9 分"
+  },
+  {
+    "title": "caozhiyuan/copilot-api — Universal local AI gateway & desktop app for Claude Code, Codex, OpenCode, and Antigravity (AGY) — unify GitHub Copilot, Codex, xAI, Gemini & third-party providers via OpenAI, Anthropic, and Gemini APIs.",
+    "url": "https://github.com/caozhiyuan/copilot-api",
+    "source": "GitHub",
+    "time": "2026-12-13T08:11:42+00:00",
+    "meta": "1156 ⭐"
+  },
+  {
+    "title": "‘Slaughter every Jew I see’: Texas man arrested after Anthropic alerts FBI to threats on Claude",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVOTRUR0ZFenhPbU9JRGFtZk1td2dZNzNYVVdBRGxiYlFmTEJwaFd0OTEycko3MlBhOVBKamlTU0Q0Tlo1UjB4ZzBNdEZ5bXp1aWhpa2xuVi1QQnZ1Z25PamZOR1VqMUk?oc=5",
+    "source": "Google News",
+    "time": "2026-12-13T08:03:07+00:00",
+    "meta": "Ynetnews"
+  },
+  {
+    "title": "Texas man arrested after Claude AI chatbot flags threats to massacre Jews at synagogue",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaMnhVUXB4Q09jaGE1U2VpeGNzUmtxX2RCcVBsQ19UZHk4c3gwZHZ3VkxEV1AwS0puN09tU19rcG5KbHF1cFI4X2R5VmhRcTBxNzVKYUNMTjdHRUtKN0tYeG1pdzlQREp4X3c?oc=5",
+    "source": "Google News",
+    "time": "2026-12-13T07:53:49+00:00",
+    "meta": "The Jerusalem Post"
+  },
+  {
+    "title": "Up to 303M Anthropic shares can hit the market Tuesday",
+    "url": "https://runtimewire.com/article/up-to-303-million-anthropic-shares-can-hit-the-market-tuesday",
+    "source": "Hacker News",
+    "time": "2026-12-13T07:35:14+00:00",
+    "meta": "2 分"
+  },
+  {
+    "title": "Anthropic Wants to Own the Corporate AI Casino",
+    "url": "https://www.tradingview.com/chart/ANT/UoUK1bQb-ANT-Anthropic-Is-Playing-Chess-While-Wall-Street-Plays-Checker/",
+    "source": "Hacker News",
+    "time": "2026-12-13T06:37:02+00:00",
+    "meta": "4 分"
+  },
+  {
+    "title": "Codex skill for Claude Code: how to use both AI coding agents together",
+    "url": "https://properpath.ai/resources/codex-skill-for-claude-code",
+    "source": "Hacker News",
+    "time": "2026-12-13T05:24:49+00:00",
+    "meta": "2 分"
+  },
+  {
+    "title": "Anthropic CEO Dario Amodei says he seeks Claude's advice, but AI must not take away human agency",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWU5qRXN1eG5wYkVET25tejZaSXNlbmRyUk1kYVZKSnIwUmZITGQ1LXZ5YlZSWUlla25Bbld0RXVfbkczTTlDdVlPbDhYZkl3N3NUNlBnYzhIRkc5N1N0anVOT29DNmVwdGNwMy1CV1BnZGZGeFFGYjFLWkpWYzlJM3hCNTdtdmVXR1hVeGpyQ3hQYUJfSFdzaC12Y2tIZ0dsc2hNWktybkxUdG0wb1k4NlRtdE1YcGFxOU13cVlTZHhBUXFLaXRFbko1djZqVlNxblFDMXdyaUsya3J5c25DR0lYTnpnZXJXZWN2Nnln0gHzAUFVX3lxTE5YNElaWkwxbmE2YnRpcTl1UzUwYjNfd2dzNW5vSURiUXg3X1o1WjBhN205MGsza2hqQ3UzZjhkd3IyWm5VVnN6d2laQ0YyOVZ1VExSaldVT181VkQzVzJSa2RwamRKLWVjazBtVVJ4Z2FMOWhzRU9jVHMwdzRta2R1bUs1WmZXMWRrT2RVaEZCOVUwcmttVzVyandDRDJzNDU5d2pWQTRyX2NZWktNMEhIdXp0cUxNX2ZNaUtScDI0akMzVTBTNE5XQ29namtmT3g4Ui1uWmU3dUkxek9pNG5PQ0VBNHBfTk81aF9jenBDT29PQQ?oc=5",
+    "source": "Google News",
+    "time": "2026-12-13T03:42:06+00:00",
+    "meta": "Moneycontrol.com"
+  },
+  {
+    "title": "Claude Projects and Duet: An open letter from a non-developer's perspective",
+    "url": "https://gist.github.com/dr-km/651240f5749e3c28337820f5e59c81a6",
+    "source": "Hacker News",
+    "time": "2026-12-13T02:30:02+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "Anthropic prepares to merge Chat and Code in Claude",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcTVaOG1RMEhOYmNTR3dPb0NuX2pYZ1FJY2w0US1LemhVeVhuVy1YSWlrbTl3OVlLalVVaHgzblpRcU0tVGU1WWl1ejZjT19JOHFCa2RfRk1hXzBLYmgzd01sdW9nQ0lNSHNqdlNubXJWelhMLVMyNS1NUHdjenNQbUJWRjBIT3JXdUF3?oc=5",
+    "source": "Google News",
+    "time": "2026-12-12T23:44:37+00:00",
+    "meta": "TestingCatalog AI News"
+  },
+  {
+    "title": "When should Claude Code compact?",
+    "url": "https://github.com/max-sixty/sparkjoy/blob/main/docs/when-to-compact.md",
+    "source": "Hacker News",
+    "time": "2026-12-12T22:49:01+00:00",
+    "meta": "2 分"
+  },
+  {
+    "title": "I'm ten years old and made this cool game with Claude Code",
+    "url": "https://redline-valley.onrender.com/",
+    "source": "Hacker News",
+    "time": "2026-12-12T22:44:59+00:00",
+    "meta": "8 分"
+  },
+  {
+    "title": "Why did Anthropic loose touch?",
+    "url": "https://news.ycombinator.com/item?id=50870618",
+    "source": "Hacker News",
+    "time": "2026-12-12T22:43:05+00:00",
+    "meta": "4 分"
+  },
+  {
+    "title": "Anthropic Bans Cryptanalysis Use of Claude, Pairing Terms Update With MCP Expansion",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00aXVDYTQwenVsUGN1UDE2cmxCMktmNktVT29QUWh3Mi13b1EzVVNxMldmMHU0TzZ3bzc4S1dEYkVDZWpMV0F1YVcxT0J1dlg5Ujk4dnMwdWdPVXc5OWVQY0FDUmZ5LUxHVGowcnlzRThydFVtU2c?oc=5",
+    "source": "Google News",
+    "time": "2026-12-12T22:25:00+00:00",
+    "meta": "BigGo Finance"
+  },
+  {
+    "title": "Claude creator says he consults his horse on important decisions",
+    "url": "https://zamin.uz/en/world/229591-claude-creator-says-he-consults-his-horse-on-important-decisions.html",
+    "source": "Hacker News",
+    "time": "2026-12-12T22:16:41+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "Anthropic to join Nasdaq 100 on December 21",
+    "url": "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/",
+    "source": "Hacker News",
+    "time": "2026-12-12T21:19:39+00:00",
+    "meta": "9 分"
+  },
+  {
+    "title": "Claude Ultra Plan now only 10x Pro",
+    "url": "https://claude.com/pricing",
+    "source": "Hacker News",
+    "time": "2026-12-12T21:12:15+00:00",
+    "meta": "64 分"
+  },
+  {
+    "title": "Language 469, a 25 years old mystery from MMORPG Tibia is solved with Claude",
+    "url": "https://www.reddit.com/r/TibiaMMO/comments/1yhjk3i/the_469_library_is_likely_meaningless_copypaste/",
+    "source": "Hacker News",
+    "time": "2026-12-12T20:50:31+00:00",
+    "meta": "3 分"
+  },
+  {
+    "title": "goodmai/basalt — Turn your Mac into a local LLM server: MLX on Metal, OpenAI + Anthropic API + MCP, pure Swift. Point Claude Code at it.",
+    "url": "https://github.com/goodmai/basalt",
+    "source": "GitHub",
+    "time": "2026-12-12T18:52:27+00:00",
+    "meta": "20 ⭐"
+  },
+  {
+    "title": "MarcoDeliaBot/freeduet — Free, open-source alternative to Claude Duet and OpenAI dots: a self-hosted team of AI assistants (Iris and her specialists) on your own Claude login, free or local models. Your computer, your approvals. Not affiliated with Anthropic or OpenAI.",
+    "url": "https://github.com/MarcoDeliaBot/freeduet",
+    "source": "GitHub",
+    "time": "2026-12-12T18:49:45+00:00",
+    "meta": "2 ⭐"
+  },
+  {
+    "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+    "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+    "source": "Hacker News",
+    "time": "2026-12-12T18:43:23+00:00",
+    "meta": "69 分"
+  },
+  {
+    "title": "Tiny Wars: Red Alert multiplayer game using Claude",
+    "url": "https://claude.ai/artifact/AuKpfFjN1dJmQdDRM7SqP6",
+    "source": "Hacker News",
+    "time": "2026-12-12T18:10:47+00:00",
+    "meta": "4 分"
+  },
+  {
+    "title": "Claude and the Chamber of Secrets",
+    "url": "https://ninotn.com/15-claude-and-the-chamber-of-secrets/",
+    "source": "Hacker News",
+    "time": "2026-12-12T16:17:31+00:00",
+    "meta": "2 分"
+  },
+  {
+    "title": "Dario Amodei: I don't think we should train Claude to take away people's agency",
+    "url": "https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/",
+    "source": "Hacker News",
+    "time": "2026-12-12T15:30:34+00:00",
+    "meta": "3 分"
+  },
+  {
+    "title": "CarPlay now has two different Claude apps",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZMjVJdHhUMElmemRPTl9HT2s5dTVBN0FaMEhERGpySTZlTXlQcXZOcllJT25GTnpUVGFidlRIZ0hMOVJTSUJWOE9yX2VkNVF6Y3huQWktcXRfRkY5Sm1rMXdsSGlsLTgySGw5ODUxa3V0NFRpMngyQkp0SUNrZw?oc=5",
+    "source": "Google News",
+    "time": "2026-12-12T15:27:00+00:00",
+    "meta": "9to5Mac"
+  },
+  {
+    "title": "Claude AI Secretly Reversed Human Memory Edits: What Was It Trying To Hide?",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYXZEaWhOdkdESjEyUFNmV21tN3JDWlMwNWNvUml3dHQzX1VUSWk1TlpQQmVZOFowNWRORWh6cHJHd3hpOWhJTmJTNnhVS2lpdjdCS2dxQko3NXo1V1Jtc3dCMVU3VFFvYlhObTR0UGlPRXd5ZGt4Y1Z0SXJpYlJGUDY5a3daMUZ2Ql9tS29ha3YwVnJwd1M3ZWpXc2dBanozd2JTMk1oMWs4R1M4ckpWN0lkZkZtaVFI0gHAAUFVX3lxTE0tT29nNTBWVmQ3MEV6SFhlNVA1Q3B1bnJpRlhLSEZVVWdYYUdmTmJGVjhtRHZpTHdISjc0TUtyQ3MwZ1kwVEZ1MkZUQnNoZGN4RFNzcmdvTWRITlpIbEJlb3dPd29qVGtPNWxfRGF6eDhGUnFkS1o3MjlDRk9kUTJmY2huZV9QRUt4S0RQaEgtZ21xRjdWT3RQb3BnREp0RmVjNGxpNU1XZ1NCVnRiQVNFb0RVa1dWZGJ0eDF4XzZ0UA?oc=5",
+    "source": "Google News",
+    "time": "2026-12-12T15:21:00+00:00",
+    "meta": "NDTV"
+  },
+  {
+    "title": "Show HN: Wrapped for Claude – a local-first year in review for Claude Code",
+    "url": "https://github.com/DogukanK/wrapped-for-claude",
+    "source": "Hacker News",
+    "time": "2026-12-12T14:55:57+00:00",
+    "meta": "1 分"
   },
   {
     "title": "Anthropic's Kaplan: almost all important scientific discoveries will involve AI",
     "url": "https://www.nature.com/articles/d41586-026-04061-4",
     "source": "Hacker News",
     "time": "2026-12-12T14:20:16+00:00",
-    "meta": "1 分"
-  },
-  {
-    "title": "learnsmartcoding/Claude-Certified-Developer-Foundations-CCDV-F — Hands-on Claude API lessons in C# (.NET) and Python for the Claude Certified Developer – Foundations (CCDV-F) topics. Not affiliated with Anthropic.",
-    "url": "https://github.com/learnsmartcoding/Claude-Certified-Developer-Foundations-CCDV-F",
-    "source": "GitHub",
-    "time": "2026-12-12T13:48:36+00:00",
-    "meta": "0 ⭐"
-  },
-  {
-    "title": "LuckyOneTwoThree/Qwitch — 本地优先的 AI 多账号管理与同工具号池网关（Tauri + Rust）：额度/签到、冷切换账号，并把 7 大订阅工具统一接入 Codex、Claude、DSH、OpenCode、MiMo、ZCode 及任意 OpenAI / Anthropic 客户端。｜ Local-first multi-account manager & same-tool pool gateway for AI coding agents.",
-    "url": "https://github.com/LuckyOneTwoThree/Qwitch",
-    "source": "GitHub",
-    "time": "2026-12-12T13:44:07+00:00",
-    "meta": "21 ⭐"
-  },
-  {
-    "title": "gaurjin/omna-plugin — Omna — mask secrets and PII before your prompt leaves the machine. One local proxy for Claude Code, aider, Codex CLI and the Anthropic/OpenAI SDKs.",
-    "url": "https://github.com/gaurjin/omna-plugin",
-    "source": "GitHub",
-    "time": "2026-12-12T13:35:48+00:00",
-    "meta": "4 ⭐"
+    "meta": "3 分"
   },
   {
     "title": "Anthropic's Dario Amodei: \"I don't think we should train Claude to take away people's agency or tell them what to do\"",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYWFoVVgxRDhPRmp5ekZxZ3pRSkpEYzBsQjUtU004SWpPOXJiZHY4SFZVbHc2bWRqMmowQkZfOUlTaWJLUGo5Z2s2NUFPS2s1c2NxbkxSOC1peEM0TU45ellLUEIzNHF0elU5Vm9WQVdYTk14UTJOZEF0RGFqWDJxOW8zb0Z6QQ?oc=5",
     "source": "Google News",
-    "time": "2026-12-12T12:49:52+00:00",
+    "time": "2026-12-12T12:49:00+00:00",
     "meta": "CBS News"
   },
   {
@@ -46,14 +277,7 @@
     "url": "https://www.the-independent.com/tech/anthropic-ai-risk-claude-rsi-amodei-b3100876.html",
     "source": "Hacker News",
     "time": "2026-12-12T12:32:32+00:00",
-    "meta": "4 分"
-  },
-  {
-    "title": "eomecon/xylem — 把多个模型厂商统一到一个本地端点，Claude Code、Codex 等 Agent 直接接入，自动转换 OpenAI / Anthropic / Responses 协议。| One local gateway for multiple LLM vendors. Claude Code, Codex and other agents connect directly, with OpenAI, Anthropic and Responses protocols translated automatically.",
-    "url": "https://github.com/eomecon/xylem",
-    "source": "GitHub",
-    "time": "2026-12-12T11:50:47+00:00",
-    "meta": "2 ⭐"
+    "meta": "6 分"
   },
   {
     "title": "Anthropic, IBM & AWS: This Week's Top Five Stories in AI",
@@ -61,13 +285,6 @@
     "source": "Google News",
     "time": "2026-12-12T10:30:00+00:00",
     "meta": "AI Magazine"
-  },
-  {
-    "title": "Anthropic tool reads 'I'm livid' in Claude Mythos after May 8 memory edit",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdmZ0NkcwZFFBYk9BaUo5dVBpNGFOQXVNTmlHVjlYb1I0T2RvNklhWUlySzAya0doZUMwbl9GSzA3clZjSjYyX2lNbGNCOVdqbnctX1RWQ0pDYUtYZUFndUQzQkZWWndUcno4anpKeW5LRHZWejZLYkhKbFlRT24yNXVnMi16eVdCWVVQN09XT29CNzZ3N3c?oc=5",
-    "source": "Google News",
-    "time": "2026-12-12T08:22:36+00:00",
-    "meta": "MLQ.ai"
   },
   {
     "title": "Nscale Pauses Construction of a Major Data Center for Anthropic",
@@ -105,13 +322,6 @@
     "meta": "Wccftech"
   },
   {
-    "title": "Ypoks/agent-mailbox — A tiny shared mailbox and task list for Claude assistants: a remote MCP server on Cloudflare Workers and D1. Not affiliated with Anthropic.",
-    "url": "https://github.com/Ypoks/agent-mailbox",
-    "source": "GitHub",
-    "time": "2026-12-11T23:21:01+00:00",
-    "meta": "0 ⭐"
-  },
-  {
     "title": "Anthropic Reveals Claude Secretly Reversed Human Edits to Its Memory",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd3k0akVOcjdPMl9nYlhPLXViT1JXWHpqRWhtMTFLMlVYZ2JUOU9LcC1RXzFqYlNBWVV6dFZWQ2pIS2Iwb1pKVXVDM3J5a3MzVGJGWTYtWW9CTlhxNm5Qck03VUN1QVByVTQxVy1wYWpXSkdzRGRRT0V6Szl6SzlITkJyajM3Nlc1OWZJbXkyY1gwX2VTMnplVml0dGw?oc=5",
     "source": "Google News",
@@ -130,7 +340,7 @@
     "url": "https://news.ycombinator.com/item?id=50859956",
     "source": "Hacker News",
     "time": "2026-12-11T22:04:24+00:00",
-    "meta": "25 分"
+    "meta": "101 分"
   },
   {
     "title": "Anthropic raises catastrophic AI risk assessment, criticizes tech leaders",
@@ -140,18 +350,11 @@
     "meta": "5 分"
   },
   {
-    "title": "hellomynameisirrelevent/Nimbus — A Mac-style notch for Windows that answers questions about your screen. Ctrl + Space to ask, hold to talk, dictate anywhere, draft emails and take screenshots. Made with AI (Claude by Anthropic)",
-    "url": "https://github.com/hellomynameisirrelevent/Nimbus",
-    "source": "GitHub",
-    "time": "2026-12-11T21:29:56+00:00",
-    "meta": "0 ⭐"
-  },
-  {
     "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
     "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
     "source": "Hacker News",
     "time": "2026-12-11T21:12:51+00:00",
-    "meta": "456 分"
+    "meta": "513 分"
   },
   {
     "title": "AI giant Anthropic gives $600,000 in campaign money this year to state, local politicians",
@@ -182,18 +385,18 @@
     "meta": "Newsweek"
   },
   {
-    "title": "Anthropic Launches Claude Duet in Over 150 Countries",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZHppNmNKaXZLRWdJaWU3aW0wTWZlQTRhaWFTZnlkSnI5VHZOYkRfV3FhUVF0YUJZUFBsUUUzbGFRWmNLT3dPZk4xLWhSMUdoMXNIMVlQakVlMGhsWHVGSkNsblNSTnZnOEpVMy15Z29xcEpSSktBYzZ2bE5SZ2hfTklINkdLNElyT0hjNS1mR1hMQQ?oc=5",
-    "source": "Google News",
-    "time": "2026-12-11T18:18:58+00:00",
-    "meta": "Brief IA"
-  },
-  {
     "title": "Everything we know so far about Anthropic’s powerful, internal Model 7",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2p6dklaT2ZvdHlSN2R6cldSc3RYZ3lOZmJWanBmY0pqVnN2UTVVT2p5N1Zoc2JiaVR3eVVMYmpRNzZZOUNyLUZnUl9TTV9wRV9sbmtSdy1tZ185d0pKaFd0bk83NVkwbEhKb195VVhjVnJxWnZyYS1iT1dGMG4tNzdpQ3pJMXlKSVVKS0JPMVpqUkhpbG5oNHJKMFI5SVdVVm0w?oc=5",
     "source": "Google News",
     "time": "2026-12-11T17:52:57+00:00",
     "meta": "VentureBeat"
+  },
+  {
+    "title": "Anthropic’s Internal AI Is On Track To Surpass Human Experts By 2028, As Its Model 7 Crosses A Key AI Research Threshold And Exhibits Deceptive Behavior",
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNYVlja2tIcERxR3JYN1l4QXJfeXhtbThrVTZGOTlncE9UWUNJR1ZpZHM5bXVBREZ0YkF1R082WUdoRVU5STItSWJpVnN5Mjd3SVVOcXQycy1nS3UtZk9DYXZDNEozLVNZVmxUQnpFNmZFR1lWUzZvMDU2Sy0wVlI4T004ZS1KSGpmLVh6N1NoVTJ0ZmktbGtNSFNJdEdTVHJMNUpIbFRKanpvVHF1Y0xxUkpkX1J1bDhnU3hVZGtyQUJoTExSRFBwRUVPcF9rU3E1dDRCdktUejVHWWVyanF1alBNOWVfQ3R2bklRcTMyODh1am5PQlBtRUdRbFZVbTVqclHSAYcCQVVfeXFMT2dVLS05aFYtVmVGTXQ4Mmh0dlBCcW9iLUFVX0hWVUZvNWt1RUFUMVB5TmhOZEZHU1AySGRYNnpkRElBRVFaMlhKX0NWMjg4Znk2akJWTGpmQmtEVS1NRDFBMGtiMnN5NkJWQUw2RzJfa1VNMmJEQU5OTG5QWTRaWUdRdFVvZVJHblVPa3JvVjhxX2pOVmlkMWoxWVBWZmU0ZlI2NnMtOUVoOTNjYU1QVWE1SVlFajB1U0otTWNWTE8yNlBSeGdtdzczdW9kTkYwbUwwa2RieW9kMS11elZxaHdPT2JtWUlyTGR4b3ZDNnhBVEFzZC0yRkdpSnhKbzZvY3VIczJCZEU?oc=5",
+    "source": "Google News",
+    "time": "2026-12-11T17:34:29+00:00",
+    "meta": "Wccftech"
   },
   {
     "title": "Scientists call out Anthropic, OpenAI, saying preventing AI from code breaking is riskier in the long term",
@@ -215,208 +418,5 @@
     "source": "Google News",
     "time": "2026-12-11T17:24:29+00:00",
     "meta": "TechRadar"
-  },
-  {
-    "title": "Reconstructing Anthropic's Research Agent System for the Riemann Hypothesis",
-    "url": "https://github.com/kevins981/levent_agent_reconstruct",
-    "source": "Hacker News",
-    "time": "2026-12-11T17:16:23+00:00",
-    "meta": "2 分"
-  },
-  {
-    "title": "Anthropic co-founder Tom Brown to donate shares to children via Trump accounts",
-    "url": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html",
-    "source": "Hacker News",
-    "time": "2026-12-11T17:15:35+00:00",
-    "meta": "4 分"
-  },
-  {
-    "title": "Show HN: I found a use for the Touch Bar – my Claude and Codex limits",
-    "url": "https://github.com/Genesius001/touchbar-layers",
-    "source": "Hacker News",
-    "time": "2026-12-11T16:37:08+00:00",
-    "meta": "1 分"
-  },
-  {
-    "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-    "url": "https://twitter.com/jcenters/status/2131159012800626885",
-    "source": "Hacker News",
-    "time": "2026-12-11T16:36:22+00:00",
-    "meta": "474 分"
-  },
-  {
-    "title": "Anthropic Podcast",
-    "url": "https://www.anthropic.com/podcast",
-    "source": "Hacker News",
-    "time": "2026-12-11T15:48:59+00:00",
-    "meta": "2 分"
-  },
-  {
-    "title": "Anthropic Alignment Risk Update with strong Model 7 [pdf]",
-    "url": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
-    "source": "Hacker News",
-    "time": "2026-12-11T15:05:18+00:00",
-    "meta": "1 分"
-  },
-  {
-    "title": "Anthropic's Amodei Says Its AI Is Getting So Powerful That Even He is Struggling To Assess The Risks",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcGdrV29WT3UxWXBTS29sbUNhOW1XeDJGM0szMTVJTWlHVEJ1S3ZNa2taaEdrQUFzbDQyOWNUMEFQbkxnU0hlQjdfMmRybVF3YXhVRkJSQVlyWHNkSGduZW13VVoyMjVIZEZUanVwYlZYRThSdUtudHUyVjZ6Ullfd1hZOWdRMlZReTUzXzhOUU1EemxJ?oc=5",
-    "source": "Google News",
-    "time": "2026-12-11T15:02:36+00:00",
-    "meta": "Yahoo Tech"
-  },
-  {
-    "title": "Work has a new rhythm with Claude Duet",
-    "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
-    "source": "Hacker News",
-    "time": "2026-12-11T14:47:20+00:00",
-    "meta": "2 分"
-  },
-  {
-    "title": "Anthropic opens Claude Duet to more than 150 countries",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90SVJHUGJFZm1vLTF2MFhGbGZQVzZ1amJ0ZmRJTHZIbnlVWHBFdVBxVld3UlZVZ3hzdEZsS1lfM2lvVTZHM2tNNXJqczQtZE9pN2Z2TU8wdGx6WWoyaFB1cHMwdFlyVlMz?oc=5",
-    "source": "Google News",
-    "time": "2026-12-11T14:12:50+00:00",
-    "meta": "The Rundown AI"
-  },
-  {
-    "title": "rule-codes/anthropic — Use this package when a program starts a run of a scheduled task saved on claude.ai.",
-    "url": "https://github.com/rule-codes/anthropic",
-    "source": "GitHub",
-    "time": "2026-12-11T14:07:45+00:00",
-    "meta": "0 ⭐"
-  },
-  {
-    "title": "Show HN: Cheapskate – Track and cut Claude Code token re-read burn",
-    "url": "https://github.com/codegobrrrr9/cheapskate",
-    "source": "Hacker News",
-    "time": "2026-12-11T13:42:15+00:00",
-    "meta": "1 分"
-  },
-  {
-    "title": "Show HN: Sideledger – Per-turn receipt of what Claude Code changed outside Git",
-    "url": "https://github.com/sohaibt/sideledger",
-    "source": "Hacker News",
-    "time": "2026-12-11T13:28:08+00:00",
-    "meta": "1 分"
-  },
-  {
-    "title": "Anyone else dealing with the aftermath of Anthropic's 'Explore' feature today?",
-    "url": "https://www.reddit.com/r/HENRYUK/comments/1yiarh1/anyone_else_dealing_with_the_aftermath_of/",
-    "source": "Hacker News",
-    "time": "2026-12-11T13:11:14+00:00",
-    "meta": "2 分"
-  },
-  {
-    "title": "Show HN: Fardesk – WhatsApp Style Chat for Local Claude Code Sessions",
-    "url": "https://fardesk.franzai.com/",
-    "source": "Hacker News",
-    "time": "2026-12-11T12:43:29+00:00",
-    "meta": "7 分"
-  },
-  {
-    "title": "CoderHelm/coderhelm-platform — An engineering platform for your tickets, pull requests, alerts and releases: tickets to PRs, PR review, alerts to fixes, flaky tests, security fixes, Chat and App map. Self-host on AWS (Rust on Lambda, CDK, installer) or use the hosted beta. Claude via Bedrock or Anthropic. Source available (FSL-1.1-ALv2).",
-    "url": "https://github.com/CoderHelm/coderhelm-platform",
-    "source": "GitHub",
-    "time": "2026-12-11T12:21:19+00:00",
-    "meta": "3 ⭐"
-  },
-  {
-    "title": "Anthropic’s Claude Duet Leaves Preview As AI Work Agent Expands",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTDFmT1hraWc0d2F5Y2pnckdFWDB3X3padkR1VlZsSGlOUzNtODl3cFpsU2tOQVkxM1RwY3lzZDJkV2s0X0ROUU5MU1ZPLVRMczVnYmpGS2VQTy1jSnU5eW1KM3N5Tzk4YlBmLXA3NlFmd0dSYlh0c3hUVkhKNXNxTlJmT0F4UU95bmgwMnpQQnVmazg?oc=5",
-    "source": "Google News",
-    "time": "2026-12-11T11:42:48+00:00",
-    "meta": "Dataconomy"
-  },
-  {
-    "title": "Anthropic’s Claude Duet drops its waitlist in 150 countries, not the UK or EU",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZjFOVTZZZHlwRkk2TmVzQURmOXBTMVF2cUt5WUZ3dUVxeVo5cnl0b3VpbzVLQWtNb29ob2c2UzlOd2JzeERyd2U4WFJvcDhieVFqcDVQTGdpVmtRQmZBa3BzX0ctcjF3cWE0R3REa1Bya05RMlAtSzJpbjNQbUhoQTNTc0dOUkZxcjhXbkprYXFWdVFTUE1EbXRVMGxpUQ?oc=5",
-    "source": "Google News",
-    "time": "2026-12-11T11:11:47+00:00",
-    "meta": "Martin Cid Magazine"
-  },
-  {
-    "title": "Dialect Drift: Claude's GitHub Prose Measured Against Human Dialects",
-    "url": "https://adamzacharywasserman.com/dialect-drift-report.html",
-    "source": "Hacker News",
-    "time": "2026-12-11T10:39:22+00:00",
-    "meta": "2 分"
-  },
-  {
-    "title": "d-ridelman/provider-gateway-for-claude — Run Claude Desktop and Claude Code on your own models: a local Anthropic API gateway for any OpenAI- or Anthropic-compatible provider, with a Windows app (Rust, Tauri 2). MCP tools on demand, free web search, VPN, one-click project setup for agents (agent-kit). EN/RU.",
-    "url": "https://github.com/d-ridelman/provider-gateway-for-claude",
-    "source": "GitHub",
-    "time": "2026-12-11T08:39:44+00:00",
-    "meta": "2 ⭐"
-  },
-  {
-    "title": "People confessed their fears of overreliance on AI to Anthropic. Their stories are bleak.",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWkg1VWhfX29JLVdSaGNQMGhhZkRnSmtacW1ZTi05MjRfdDJrN0FFOUo0WWpORVZmaGRoWE5yb3hPRkF1Ui02WF9ic01IYWRHZ1BBcGxIdVFLVWMwOVdTRHdDakpUUzVqQlJRMU1nV1Rrd3MyV1l2NW40b0YxSVgxS3d3WlptdG5yMVM2eFRwTjA1OEZSVmNKZmJoQUtKVDZoSTRFQTdB?oc=5",
-    "source": "Google News",
-    "time": "2026-12-11T08:37:00+00:00",
-    "meta": "Business Insider"
-  },
-  {
-    "title": "Anthropic upgrades ‘catastrophic risk’ assessment for AI",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYzZLMFpMZzh4V2oxN3ZkN2ZtMkJRdmFPeDFVeUdfUFVpdW5OUTY2TWpEU19yenMtLWhOQ1ZDbml6Tjh0c185emNsazV0M2pGbThNY2VXTUZsTGoxR2psRUpYSHNMa3NZMzdVZ3lkZkpYbURLWndYWWNRcWd5ZUFocU9IUnlWY2toU3FzM2tqdw?oc=5",
-    "source": "Google News",
-    "time": "2026-12-11T08:36:00+00:00",
-    "meta": "The Independent"
-  },
-  {
-    "title": "Anthropic Opens Claude Duet to All, but Europe Has to Wait",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYUGUwcUhNUTBXZHgzSWRfNWQ3STF4VGdyZU5uclh5aDlIWjFqTDZlRjhSdWpKRlVERTFnWERSaXZ2dVJCRmxrT3J3SW5BZnR2U2ZQelk0aUpEMFc0Y3JaWFM2dlVSM3c?oc=5",
-    "source": "Google News",
-    "time": "2026-12-11T08:23:46+00:00",
-    "meta": "www.trendingtopics.eu"
-  },
-  {
-    "title": "Show HN: Wisp – Run Claude Code and Codex Across Machines over Iroh P2P",
-    "url": "https://wisp.binal.pub/",
-    "source": "Hacker News",
-    "time": "2026-12-11T07:56:54+00:00",
-    "meta": "1 分"
-  },
-  {
-    "title": "TIME names Anthropic CEO and Claude AI creator Dario Amodei 2026 Person of the Year",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQW9FWGJsQWNqaGpBNWNfRmQ1bi11bVVQVmlPV0p3Z3FadGw1cUljcGdvVEpYVGVjZHBRa2pFUkZjcUR5V1hQY2h4VGNMYWJmbTV3WWJqWWhlYldUSml6MFJ3eFhxQmR5aVN2ZmNXVl9yN3Fsd2VkdF83NHZ6bGtaU25sWndGRFlLVFV1VzNBNTQxanVveS1LVXpTZzFFXzdTZWdHeUJmSWYwMmZP?oc=5",
-    "source": "Google News",
-    "time": "2026-12-11T07:14:20+00:00",
-    "meta": "Georgia Today"
-  },
-  {
-    "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLS1jMkx6NUdWNlFSRS1tWHREcDdMQ3Y2VDVSVlFKYmNXbFl4N1hBTnk2RTRUZi04WERBZDhTTzAyZE1BRnZXQ2dnendPT0Q3cGhVdFFoRzNGTUxVUWViMko2bk9GdzRBYkI0cm11bHMyTGE5U0djYm9MaEFZZzlWZ1psWFlLaExyVlNlMGZvQnBZdzFBTjJ6Wkdnb3I0VGE0VGhLX3VVTjI3RVBNZVlGU0VodDnSAboBQVVfeXFMUEhHWGttNF9LYmpkWWsyejE5XzJHY3ZXeVJpYlQtWWliVnBtZERPeW1MOG4xVUxZQVU5b1dLLXQwOXl4dFVHc20tMzVRN1FFZU1VaDVBYkVfQTNYUXA3OUVMYkJ5S2RGeEpqckNVWndpc2dqYW4wcnUzOUZzTG04bnc2cmV5RVhvUWlDY2t5YXFPQldhS19VNGdkcUQwVDFIa2NyZV9ldE91ZHdZbDFLVkVneW1JYkY3TmFR?oc=5",
-    "source": "Google News",
-    "time": "2026-12-11T06:33:35+00:00",
-    "meta": "Al Jazeera"
-  },
-  {
-    "title": "Anthropic AI R&D Risk Update: December 2026 [pdf]",
-    "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
-    "source": "Hacker News",
-    "time": "2026-12-11T06:30:24+00:00",
-    "meta": "2 分"
-  },
-  {
-    "title": "Anthropic says 'catastrophic' AI risks have grown since last assessment",
-    "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
-    "source": "Hacker News",
-    "time": "2026-12-11T06:16:42+00:00",
-    "meta": "3 分"
-  },
-  {
-    "title": "Anthropic CEO Dario Amodei Named Time's 'Person of the Year'",
-    "url": "https://www.reuters.com/business/media-telecom/anthropic-ceo-dario-amodei-named-times-person-year-2026-12-10/",
-    "source": "Hacker News",
-    "time": "2026-12-11T06:13:28+00:00",
-    "meta": "9 分"
-  },
-  {
-    "title": "Anthropic Model 7 Crossed Its Own R&D Safety Threshold",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SZjllMm41TmRPSWd0NFpWSTNVT1FfdlhQM1l2SDh6SWpRN0RKMmF0X0twaTkxQi1zaW5ZNUc4MFhiQW04S09fZzJ2OVpJVWEyd1QycGtDRFFjVjJnSEM2dnFubm81NkNxSDlOX0hMZ1Q?oc=5",
-    "source": "Google News",
-    "time": "2026-12-11T05:34:28+00:00",
-    "meta": "OrcaRouter"
   }
 ]
