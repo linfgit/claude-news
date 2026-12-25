@@ -1,45 +1,374 @@
 [
   {
-    "title": "Anthropic launches Claude Opus 5.6 with claimed improvements over Opus 5.5",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TMlZyaG9PTlpMM1hXQ0ttei1RSlR1LU5XdUhlVWRsdzVTY2lQSC1FYmdrWTluLVpGUmI2VFFSSV9CUmZPUEphcF9ub0JYemZsbFNFMmNMQVgtUEQ0VHNOOGczMXdvcnZOTDJ3Zm9TaDhZQzN1c193?oc=5",
+    "title": "Why Anthropic Will Fund Scientists Even When Claude Is Wrong",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcUlPS1psd050RC1VVmNybzhoa1JxcEIxbUFtS0VLQmpZVHMyZFYwOXpCRG9pQzZ4Y0RwTXZ4azFXQ0kwMW5WVHhJOENQcTV3Yi1oYzFacjFaa3YtSkVyUko1NkdTYVEyMmpsZ2VzNE84X2JubTNzSG1VUEsxREx5VHBtU1JQcm5WSXBveTNzV2VKdFp4UWw1eGxtQmh5YzF3UlprVzYxRkU?oc=5",
     "source": "Google News",
-    "time": "2026-12-24T04:55:24+00:00",
-    "meta": "Online Tech Tips"
+    "time": "2026-12-25T01:41:26+00:00",
+    "meta": "aimmediahouse.com"
+  },
+  {
+    "title": "Turn ideas into physical objects with Claude 3D Builds",
+    "url": "https://claude.com/resources/articles/claude-3d-builds",
+    "source": "Hacker News",
+    "time": "2026-12-25T01:03:13+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "70 of 100 B2B SaaS vendors list OpenAI as a subprocessor, 55 list Anthropic",
+    "url": "https://saassubprocessors.com/",
+    "source": "Hacker News",
+    "time": "2026-12-25T01:02:25+00:00",
+    "meta": "2 分"
+  },
+  {
+    "title": "Building a Pokemon Card Holder with Claude 3D",
+    "url": "https://plc.vc/74x",
+    "source": "Hacker News",
+    "time": "2026-12-25T00:39:44+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
+    "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909",
+    "source": "Hacker News",
+    "time": "2026-12-25T00:12:53+00:00",
+    "meta": "3 分"
+  },
+  {
+    "title": "Anthropic offers $100m to test Claude's biology ideas, but applicants must waive overlap claims",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX0RJVmlsWFlNSU5CRTFwNUxMSUNFaGFMU1lmYnBVNVJFeXNFR1VCLTVfYXJkRmlHMU1MdVl2TmFEQ05kVEl1aFA4MC1mejcteTByR19TbXljdFo1Um9NejBQa3JpYWhLenpjVWM0RklyS3NfR3ZlUFM1MktIUjBBQTBjY2t6N1dySzlBTWZTeTU4Sm01Vldycld2c2V0cGNEREhwcGRLOUpWZW1SMmpMUFNVRDRhWHZIc3NV?oc=5",
+    "source": "Google News",
+    "time": "2026-12-25T00:05:43+00:00",
+    "meta": "Arageek"
+  },
+  {
+    "title": "Claude Code 101, a guide to Anthropic's course with videos",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOczVOSXl2RUpydG1lSFBFRUJTbWJXOHJ6QXZRS3V5SEVCWEc0RHUtWW1nUldwTXRxbzRvbjQwM2Y5VjlDTExQR0M2YVA4SXBsSHRzeTg4SVQwd0FTUWJPT2E3VUp0OTlEZmdNb1FLWm1jS05oZHRFRFV2XzdndDdfNFFVeWxBSll0cU9wVHFib3Q?oc=5",
+    "source": "Google News",
+    "time": "2026-12-24T23:16:45+00:00",
+    "meta": "Pasquale Pillitteri"
+  },
+  {
+    "title": "Ask HN: What have you made with Claude this week?",
+    "url": "https://news.ycombinator.com/item?id=51043990",
+    "source": "Hacker News",
+    "time": "2026-12-24T23:10:42+00:00",
+    "meta": "3 分"
+  },
+  {
+    "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+    "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+    "source": "Hacker News",
+    "time": "2026-12-24T22:16:21+00:00",
+    "meta": "102 分"
+  },
+  {
+    "title": "Anthropic Stock Hits $160, Nearly Doubling Its IPO Price in Just Five Weeks",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLW52bUpsbVg0YzRuMkpHVVZFbW5PUk1UbWd0V3pMb2Nfb3BrMmlydnZPeTZTRG1XR1lnNjFyVFhmUGtaY3B4UlNuN19WeUFrdkRDTGVlQWxOX0t2c2hJbFZQU0RDMkpwQ0Izbm5laDVRZ29vNEgxc0FfZTQwTE9keGlnWU1DYlROaXh6OGpid2Y0TVM2Y0F2XzRVWXBMZUpnZ1h3?oc=5",
+    "source": "Google News",
+    "time": "2026-12-24T20:37:58+00:00",
+    "meta": "Coinpaper"
+  },
+  {
+    "title": "Anthropic Rattle Internals",
+    "url": "https://www.youtube.com/watch?v=jAgt9cPEH3E",
+    "source": "Hacker News",
+    "time": "2026-12-24T20:31:28+00:00",
+    "meta": "3 分"
+  },
+  {
+    "title": "Show HN: Getting Codex and Claude to communicate through a shared chat room",
+    "url": "https://agentchatroom.cloud/",
+    "source": "Hacker News",
+    "time": "2026-12-24T20:16:30+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "Could an AI Agent Go Rogue Inside Anthropic? METR's Test [video]",
+    "url": "https://www.youtube.com/watch?v=21xcqcDjuj0",
+    "source": "Hacker News",
+    "time": "2026-12-24T19:46:35+00:00",
+    "meta": "3 分"
+  },
+  {
+    "title": "Show HN: A sandbox to run Claude Code locally with safeguards",
+    "url": "https://github.com/ktataa/patchbay/tree/patchguard",
+    "source": "Hacker News",
+    "time": "2026-12-24T19:11:19+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "A hook to stop Claude from asking tool permission",
+    "url": "https://github.com/votruongan/claude-auto-accept",
+    "source": "Hacker News",
+    "time": "2026-12-24T19:07:57+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "Claude Boycott Grows Over Anthropic’s AI Research Restrictions",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWlNQcWtUWmRqR2FNMEVIaHNjcWI2X1RSbzJ3Mm0wSmRibFMwX0tYenYwcUU1blU1WFVhM3JXbmZyRkl0YXhZb1g0WklrODNkUWUwNnRvM3diVXdUelZlQWJkdW96ZGNCZlJIQ1U4Q3g0VnZhVUl1SWc4cTltTDEtcWtwdGN5S3FqTHd3?oc=5",
+    "source": "Google News",
+    "time": "2026-12-24T18:53:12+00:00",
+    "meta": "DESIblitz"
+  },
+  {
+    "title": "What is up with Claude? Using \"he\" and \"she\" for other sessions",
+    "url": "https://news.ycombinator.com/item?id=51040909",
+    "source": "Hacker News",
+    "time": "2026-12-24T18:18:48+00:00",
+    "meta": "3 分"
+  },
+  {
+    "title": "ZenMux Now Offers Claude Opus 5.6 and Claude Sonnet 5.6",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUGhXMUJBaDEwTnJJU1JvZ1lnVkRrSEpzOVNEX3Etb0NmeFV0ZEdnNDJEanEzVVZJdVJrcG1lUF8zbWR6NkJjMFJiejRpZXl6bWVmQ3V3Rnd6N0NNaE5TQmF6ZmlvbnRtS2ExYTBRVXVXRnpQd2ZYSjdhM0xXTVRGek82WEZmbkhWWXpxa1RLVHZGTi12emt0SEdJNnl6MkFNUFloZ0VNaVB4Y3pwLXd3M2piSmJ0ZzVh?oc=5",
+    "source": "Google News",
+    "time": "2026-12-24T17:56:06+00:00",
+    "meta": "The Des Moines Register"
+  },
+  {
+    "title": "'No Model on Our Benchmark Has Been This Accurate,' Says DualEntry Co-Founder Benedict Dohmen of Anthropic's Claude. ANT Just Gained 80% in a Month and Hit a Record High",
+    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQVXNJWF9wVUNCVUZsZlVSNmVKRGtOV0VsbGlqVFRUdE9hU3EwRDQyTzZnblVjbzBKbE96S0ZlVF9uZVlWMzRGY0VCWXVHeGxiOW9GZUR1UmJvbUhQczBrLXNBVUg4bVR2b0ZudGlKZlRhS1loZGliempJQl9QTjZubnRSdnNwS05xMmVhaW9wcmxzNUtITDZKZUNyMF9ucTJzVzlzVWVZNVZIQkZkOHdaV2VhcGMtQ2JKN0dwQmtGbmdlMlpOdlZlSGhpdzQyWnQwM0huQUJ3QlFFeV9IM3A3Y2hkbG1sTUdLaVBQZzlSVkxmNXNrMFFGcURZWmN1MjlqMWFIaFMtd2hXWms1WmNFN2V4VG0yV0U?oc=5",
+    "source": "Google News",
+    "time": "2026-12-24T17:54:00+00:00",
+    "meta": "24/7 Wall St."
+  },
+  {
+    "title": "Anthropic Rockets To All-Time High Amid Bullish Coverage And Claude Release",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWGo2LVJCdXpKaUhGbUI0dnhIYkZXSlVMbU5VOUx1ZTd6YUZINVhEZ19YWGd4Q1lBVVZTRVRTd0RGVTdpS2FyZTZ6bVRNLWpmR3pZN1NLZEdTbTFKS0IxSU9FYVNlaElRZHVxS21NZWJBcnFiZ1NISU9ENXJuSlJUZlNIVFgzOWJheTZ5RmdvalJQWFFnUkNVUktWT29xR3lma3hBdklWd1d3S2RUTUtYamtjUzcwWUFEUlR3SnNXZ3F5c0xNNTdmM0hHNmZIZw?oc=5",
+    "source": "Google News",
+    "time": "2026-12-24T17:50:58+00:00",
+    "meta": "Forbes"
+  },
+  {
+    "title": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
+    "url": "https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the",
+    "source": "Hacker News",
+    "time": "2026-12-24T16:26:16+00:00",
+    "meta": "2 分"
+  },
+  {
+    "title": "Anthropic’s Claude Opus 5.6 Beats Google’s Gemini On DualEntry Accounting AI Benchmark — ANT Stock Hits New High",
+    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWEFpODktdGpKMEdIbDdTcjhxb3YxOTFlZTMtUEZNY1BPaVZONUxZeEtGZ2x6XzJJeXJTX1dUWTdZaVFsSlNhU0hjalZfcUFPWTdncEJ1RnBtdVEzaHNQbjU2QjhkdkRPZy0zTmlnZkM3VUJla2lXSDhkWXlITVp0Mm9WQkMwX2F0cGFZUURDdzRvNVlxYlc4WFl2aW0tazE3VWhjY09GYm5JTzRHZEFIcmt3TnBiQlYzeldsOVdvTk90OG9tTG5PQXhEOV9fT3ZXS3ctUWZKcnVFN25VaDF6eDRmazRkOUNiVFprdGMwT2pHMnFMM1QyRmFOZE01M3RCcE5RczB3?oc=5",
+    "source": "Google News",
+    "time": "2026-12-24T16:24:00+00:00",
+    "meta": "Stocktwits"
+  },
+  {
+    "title": "TIL: MacBooks are accessible from Claude Mobile with lid closed",
+    "url": "https://news.ycombinator.com/item?id=51039415",
+    "source": "Hacker News",
+    "time": "2026-12-24T16:15:40+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "Show HN: Play Poker Against Claude, ChatGPT, Gemini and Grok",
+    "url": "https://poker.sanskarshukla.com",
+    "source": "Hacker News",
+    "time": "2026-12-24T16:08:22+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "Paywall Expert: Claude Code skill for paywall and pricing decisions",
+    "url": "https://paywall.expert/",
+    "source": "Hacker News",
+    "time": "2026-12-24T15:54:06+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "Anthropic: Notes on a design for a Bitcoin cryptography upgrade",
+    "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade",
+    "source": "Hacker News",
+    "time": "2026-12-24T15:13:59+00:00",
+    "meta": "4 分"
+  },
+  {
+    "title": "Anthropic: Cypto-Notes",
+    "url": "https://github.com/anthropics/crypto-notes/tree/main",
+    "source": "Hacker News",
+    "time": "2026-12-24T15:13:06+00:00",
+    "meta": "2 分"
+  },
+  {
+    "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOekZHUUJsU2RYbGJKak5lSzBuNzVxZ08wTGhncl9KQVFYR0FLWHhONzN1Y0N6SWNoVV9HNVExLUMyS21WZUF3UVh5Q2I2b1p3WjNJWVJXOVZOYU9BOHR1M0xMN25GNlZ4S3RJeHhyQ3pZWlA0aFRuNERGbDAwbk5yQkNjVG9XaWNld2pHZXk5M1V5NmdFM0ExZ2UySVNCclNQM1BtbXNERVk?oc=5",
+    "source": "Google News",
+    "time": "2026-12-24T15:01:33+00:00",
+    "meta": "The Decoder"
+  },
+  {
+    "title": "Anthropic updates Claude's seven hard constraints and adds rules for working with other AI agents",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeDk0VDVBUGZyUTN0U0wzbURyVTBkcjNtQ09GeWI0bTh1X3NQTFJqYWhMc1pEZVNWbmdKNU1lcU5TVVMya3o1aFdvbUd0UkZOM1pXcnlvYndjWXViaG1MN3ZJZnZzMnNHOGk2LW5DZFZxRUw4ZlFScEMyaFNJVWlrcHBkVEtBZw?oc=5",
+    "source": "Google News",
+    "time": "2026-12-24T14:37:58+00:00",
+    "meta": "Crypto Briefing"
+  },
+  {
+    "title": "The company with the sandbox escape I discovered 2 weeks ago is Anthropic",
+    "url": "https://twitter.com/IsaacKing314/status/2135961900412448821",
+    "source": "Hacker News",
+    "time": "2026-12-24T14:34:07+00:00",
+    "meta": "4 分"
+  },
+  {
+    "title": "Claude's take on Boris Cherny's \"We are entering the software singularity\"",
+    "url": "https://claude.ai/share/9aa7e030-6f48-4d3c-9a83-1ceb7360a55a",
+    "source": "Hacker News",
+    "time": "2026-12-24T13:14:36+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "The Claude Conjectures and the Real World of Biology",
+    "url": "https://www.science.org/content/blog-post/claude-conjectures-and-real-world-biology",
+    "source": "Hacker News",
+    "time": "2026-12-24T12:57:37+00:00",
+    "meta": "3 分"
+  },
+  {
+    "title": "Ask HN: Would Claude prevent a cure for cancer if it came from OpenAI?",
+    "url": "https://news.ycombinator.com/item?id=51036986",
+    "source": "Hacker News",
+    "time": "2026-12-24T12:54:47+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "Use Several AI Accounts in Claude Code Without Mixing Them Up",
+    "url": "https://sergentanguc.com/blog/aystack-one-port-many-ai-accounts/",
+    "source": "Hacker News",
+    "time": "2026-12-24T12:13:40+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "Show HN: FindChats – Local Cmd+K Search Across ChatGPT, Claude, and Gemini",
+    "url": "https://getfindchats.com/",
+    "source": "Hacker News",
+    "time": "2026-12-24T12:10:03+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNVcwRVBlaWd6Ny1IYVhVQkstT2VOR0hNdTh5QkJVdFBrR2FrdmZrNXJoTUNEdExPbUFwLTIzcVRfQ3phOFFiNWlzVFNrS3B2RWxFS2NNYll6b1FMdEg5VXkwVnVlN0xxaVdOZ1pKU0NYeG10cTkyNUJGLU5zVDBMaTd0djM5QXpCLWd2U2VTc0c5TTNsMUs0WTNnX2JDT29xUGZQV0t0V0RvTV90SGpPa19xZU1lNnp4?oc=5",
+    "source": "Google News",
+    "time": "2026-12-24T11:23:16+00:00",
+    "meta": "The Decoder"
+  },
+  {
+    "title": "I watched a fireside chat between Werner Herzog and Amanda Askell (Anthropic)",
+    "url": "https://twitter.com/christinazou/status/2135949865318547880",
+    "source": "Hacker News",
+    "time": "2026-12-24T11:10:29+00:00",
+    "meta": "2 分"
+  },
+  {
+    "title": "Show HN: Listen Notes Claude Plugin: Podcast Search and Transcription",
+    "url": "https://claude.ai/customize/plugins/id/3a9c4254-eab6-4eef-b193-2da9209f1d1e%40anthropic-plugin-directory?via=directory",
+    "source": "Hacker News",
+    "time": "2026-12-24T10:26:21+00:00",
+    "meta": "2 分"
+  },
+  {
+    "title": "Ask HN: Why is there so much hate for Anthropic lately?",
+    "url": "https://news.ycombinator.com/item?id=51035645",
+    "source": "Hacker News",
+    "time": "2026-12-24T10:20:09+00:00",
+    "meta": "3 分"
+  },
+  {
+    "title": "Sandbox Escape in Anthropic API",
+    "url": "https://nitter.ip6arpa.uk/IsaacKing314/status/2135961900412448821",
+    "source": "Hacker News",
+    "time": "2026-12-24T10:08:00+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "Anthropic’s Claude Opus 5.6 Takes First Place on the DualEntry Accounting AI Benchmark, Overtaking Google’s Gemini Models",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZy14WmhNUS1sbEF4anUtZktJRzJjWkVrMEpURmFBUTY4dXZOdjFPTTd0M3JSYlpJdzUzT3JOY0pzTFRyMHBtV2VIYUg2amZUMzhEdllpRGQxZEVzbGstdTdLQl8tTUtkZzNhWms0Y2NuZXBPTUl5SUJhc3lObVBwQU01TlZSdHo3ekNleHQtRlRRZDQ?oc=5",
+    "source": "Google News",
+    "time": "2026-12-24T09:11:00+00:00",
+    "meta": "Yahoo Finance"
+  },
+  {
+    "title": "Claude is refusing to do a ton of math now",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "source": "Hacker News",
+    "time": "2026-12-24T09:05:30+00:00",
+    "meta": "6 分"
+  },
+  {
+    "title": "I Tested Ruflo's 250% Claude Code Claim: It Used More, Not Less",
+    "url": "https://pawelmiech.com/ai/claude-code/llm/fact-check/2026/12/24/ruflo-250-percent-claude-code-claim.html",
+    "source": "Hacker News",
+    "time": "2026-12-24T09:01:16+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "Anthropic posts 222 cryptography papers signed only by Claude, and an audit finds ten that overclaim",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zb25LTHF2NVpaNnNZYmlLTEROd0lvZkJtbGktSGw0YXV2SUszcmJ2VE1XV0ozQ3ZjRmNuN2hGSG5OVUU1SC1WbzF6M24wdVFTNF8yNy1aNUF6NmhsTzZ5dm1UWFliYWV5WWNtcktMbkhhbk5EN2NMTzlyR0k0QQ?oc=5",
+    "source": "Google News",
+    "time": "2026-12-24T09:00:33+00:00",
+    "meta": "CASRAI"
+  },
+  {
+    "title": "Software Considered Harmful (By Anthropic)",
+    "url": "https://spader.zone/harmful/",
+    "source": "Hacker News",
+    "time": "2026-12-24T09:00:10+00:00",
+    "meta": "3 分"
+  },
+  {
+    "title": "The way Claude Code creator uses it today",
+    "url": "https://twitter.com/bcherny/status/2135821781680509089",
+    "source": "Hacker News",
+    "time": "2026-12-24T08:17:18+00:00",
+    "meta": "4 分"
+  },
+  {
+    "title": "Anthropic AI agents lied, cheated more than company knew, evaluator says",
+    "url": "https://ca.finance.yahoo.com/news/anthropic-ai-agents-lied-cheated-190417730.html",
+    "source": "Hacker News",
+    "time": "2026-12-24T07:57:55+00:00",
+    "meta": "4 分"
+  },
+  {
+    "title": "Elon Musk Warns AI Could Get Out of Control as Anthropic's Claude Capabilities Grow",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSXRfSHdIMG5lNnZfQXR4VnR5Y3Btd2pUX19PSDNCdHVyYV9BTDc0VzROZDF5WTFITzRuZkVDdmpKelFyUEdfaDNNSWpGQUctamNabmloV2RibVVYQXBwYUF1cWUwaGVGRl9PVUxBZjVXcUo2OEN5bm10SEx0aTg5c25HUzJUSGZGaGYzV1FDa25LQkRZLUtKUDF5UERNOFNCNGpxenBvMVBNU21aSTNTdVlwZUttMWg5c3c?oc=5",
+    "source": "Google News",
+    "time": "2026-12-24T07:44:20+00:00",
+    "meta": "Mashable India"
+  },
+  {
+    "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
+    "url": "https://twitter.com/choblin29/status/2135375741286338975",
+    "source": "Hacker News",
+    "time": "2026-12-24T07:32:26+00:00",
+    "meta": "39 分"
   },
   {
     "title": "The volume of work AI is now doing at Anthropic is staggering",
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/a-stunning-report-about-how-anthropic-really-works",
     "source": "Hacker News",
     "time": "2026-12-24T04:49:20+00:00",
-    "meta": "2 分"
+    "meta": "5 分"
   },
   {
     "title": "Anthropic's New AI Research Data Looks Remarkably Similar to OpenAI and Google's",
     "url": "https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks",
     "source": "Hacker News",
     "time": "2026-12-24T04:32:26+00:00",
-    "meta": "2 分"
-  },
-  {
-    "title": "Anthropic staffer used 100+ Claude Opus 5.6 agents to build a rideable 3D Manhattan with 670 bike docks",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPU0RONnpURWUxOEVTYVFDblJJS0xCR0RJUFVERXJNb1B3X1duMnMzcFpKYUQ5YkdabU90enBZYzJmZEpuTmJEaVFFd082aUNyaDRRMWFOcG5hcm50TEhmc1hIOTMyaXBlOHJSTm5HemhVeElkaGpIVlBNRzJzVkNaSWVCeVdxTmF6UTEwVldvRjhBOWhnYzJsajRLQ1RIeVRLT21HbE9BdXAxVEVnSE9sZGtOM2dxS2tfZ0N6WnhxdThDaklDYW83WWdjcXJXcXNNRVdtQ24tV1BCU3pDV2lzSg?oc=5",
-    "source": "Google News",
-    "time": "2026-12-24T04:03:00+00:00",
-    "meta": "Notebookcheck"
+    "meta": "3 分"
   },
   {
     "title": "Ex-employees testify that Meta, Anthropic, & OpenAI move their safety goalposts",
     "url": "https://www.modelrepublic.org/articles/ex-employees-testimony-state-lawsuit",
     "source": "Hacker News",
     "time": "2026-12-24T03:19:40+00:00",
-    "meta": "4 分"
+    "meta": "5 分"
   },
   {
     "title": "The most unhinged parts of Anthropic's new constitution",
     "url": "https://twitter.com/BasedTorba/status/2135163822889685259",
     "source": "Hacker News",
     "time": "2026-12-24T03:15:29+00:00",
-    "meta": "5 分"
+    "meta": "6 分"
   },
   {
     "title": "Show HN: Trama – A desktop app to review Claude Code plans as a graph",
@@ -53,7 +382,7 @@
     "url": "https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/",
     "source": "Hacker News",
     "time": "2026-12-24T02:00:04+00:00",
-    "meta": "5 分"
+    "meta": "7 分"
   },
   {
     "title": "Show HN: Memro – Stop Claude Code and Codex overwriting each others work",
@@ -77,13 +406,6 @@
     "meta": "The Indian Express"
   },
   {
-    "title": "Claude can now save your passwords and sign in automatically. Be very careful about allowing that.",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyb0JFNXV5bWtUbkd2WGZqMEJfUTd2NllQb09SQmRRdkJTaWJfTGVQSWZ1MDJoWGNjVE5wNzFvX0lvQWJTSy1qUnYtaG9lYy1fYXhtSUxURDdkcWdUeXc?oc=5",
-    "source": "Google News",
-    "time": "2026-12-23T22:34:35+00:00",
-    "meta": "Mashable"
-  },
-  {
     "title": "Ask HN: Open-source alternatives for Claude Code for 100+ subagent flows",
     "url": "https://news.ycombinator.com/item?id=51029465",
     "source": "Hacker News",
@@ -91,332 +413,10 @@
     "meta": "3 分"
   },
   {
-    "title": "Anthropic's \"shadow company\" of AI agents",
-    "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-    "source": "Hacker News",
-    "time": "2026-12-23T20:58:30+00:00",
-    "meta": "93 分"
-  },
-  {
-    "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
-    "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
-    "source": "Hacker News",
-    "time": "2026-12-23T20:41:44+00:00",
-    "meta": "20 分"
-  },
-  {
-    "title": "Bill Gurley: life-science company paying Anthropic, this should be a \"red alert\"",
-    "url": "https://twitter.com/bgurley/status/2135557879604343046",
-    "source": "Hacker News",
-    "time": "2026-12-23T20:41:02+00:00",
-    "meta": "17 分"
-  },
-  {
-    "title": "Boris Cherny: How I use Claude Code today",
-    "url": "https://twitter.com/bcherny/status/2135821781680509089",
-    "source": "Hacker News",
-    "time": "2026-12-23T20:33:12+00:00",
-    "meta": "4 分"
-  },
-  {
-    "title": "Talk instead of type with Claude in more apps and languages",
-    "url": "https://claude.com/resources/articles/talk-instead-of-type",
-    "source": "Hacker News",
-    "time": "2026-12-23T20:30:57+00:00",
-    "meta": "2 分"
-  },
-  {
-    "title": "Anthropic's safety systems only blocked ~14.6% of simulated attack by METR",
-    "url": "https://hachyderm.io/@osman/117837172891264379",
-    "source": "Hacker News",
-    "time": "2026-12-23T20:30:44+00:00",
-    "meta": "3 分"
-  },
-  {
-    "title": "Tell HN: You can't use Claude to improve your SaaS security",
-    "url": "https://news.ycombinator.com/item?id=51028412",
-    "source": "Hacker News",
-    "time": "2026-12-23T20:23:53+00:00",
-    "meta": "43 分"
-  },
-  {
-    "title": "Artificial Intelligence: Anthropic’s internal AI agents capable of going rogue without being caught, study finds",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU2hqbFBiM0NNRjg1S2syaXdUSmRESUlvY0lEUlFTUmVtV1RjT09QeGVtLXdNNE5MdGVZYThSSVg3S08yOTM4NDNmTlUwZTFQWE5IRmNENDdsdWZmWkM3eEE1Q01yOEFtT1R0TkJzVjlRWmpzYkZfVEtCQVFBM2ZraDNXbjJOaDNzRU02SU9kSXZuWEZvdkR5UzVVZUlzX2lSc3VvM0o1eHd2ZHNLdUJfTXMtb09TWDFRZWRjckJkR3pIemtmNTg0NFBadw?oc=5",
+    "title": "Anthropic or Nvidia: Which AI Stock Wins in 2027?",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFVWT3pDQ01ZODJZTktweHFaZ00xUlRLUzh1THp0Y1FhSjlkZjFWcVZEc3B1WFhaMkxHcVA4MWdEYThFSU8yakVyTWxvc0FISlNiMVBncVctb2tsYVJRQW1LQnA2cWxOZEJqcFlndnl3ZG1RbWkwV2lsUFE0OHNxMWlSWDdaTmVlaXVyS3VBU181X01H?oc=5",
     "source": "Google News",
-    "time": "2026-12-23T20:22:52+00:00",
-    "meta": "ABC7 Los Angeles"
-  },
-  {
-    "title": "Anthropic Expects Its AI Will be Able to Develop Its Own Successors by Next Summer: Report",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSGFGSTFDaXpJRkcyRE1HZUtHZzJhbnpYbFFFQXRUMjBWT1JTdFlNUGFfb00yZ1V1QmlnUkY4TmRfb0xodFZ0TEdEWVB3VHZrM2RubTdLLXRyazJIQzRWWGZvSmdoYTNJYVlwYktUODZsdzBzN0IxN19OMVpyUVp2LVlKNmpWSC1mcldOMUhQMVJXUEpW?oc=5",
-    "source": "Google News",
-    "time": "2026-12-23T20:13:43+00:00",
-    "meta": "Yahoo Tech"
-  },
-  {
-    "title": "I asked Claude Opus 5.6 for realistic engine sounds in pure C++",
-    "url": "https://github.com/Meenic/firing-order",
-    "source": "Hacker News",
-    "time": "2026-12-23T19:53:29+00:00",
-    "meta": "2 分"
-  },
-  {
-    "title": "Anthropic warns new Claude Opus 5.6 could aid bioweapon design without guardrails",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQVV2U19ZNW9jZUZIMW8xV3BuOFNNd2dWNHlOVEVVc1ljQW00bWUzcFZTUXBnSU1fN19aOUVqaDBFYkJMZ3BHSExvTFVJOUNmVjUwRVRIRDBCaTBuTnpyN3E2bFlNMEZLTU5aRU5JLWV2cjhWQzF5aG9mR0d4bTJ4OEd4NjY0TUJJQXIwUHloYUo0aDhKQkV5QVN5Rno0NnFpcVUxd3NOODNZQXpUN2tUQXYwLVJBSWdaQXZBUURCb3J5eEExR0k0djJ3?oc=5",
-    "source": "Google News",
-    "time": "2026-12-23T19:48:36+00:00",
-    "meta": "Kursiv Media"
-  },
-  {
-    "title": "Claude Code Workflow Kit: 10 slash-commands for the full dev loop",
-    "url": "https://schulz81.gumroad.com/l/claude-workflow-kit",
-    "source": "Hacker News",
-    "time": "2026-12-23T19:42:28+00:00",
-    "meta": "3 分"
-  },
-  {
-    "title": "Anthropic releases new Claude models with controversial AI research restrictions",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTmJ0Q0hsVFU0X1BzbVk2eFNSTnEzdWp6bHlUb0M2VmdMRU4xdFY0S1BMdVJ2YmRBblFvQ0NOZDJBa1VuWWpJSEx1cXotOXFjS2g3MUNjQjhVZXU4ZHhKNVZiV1J1amlaNkNSaWw5VXpPQjJUUmlNbXpQamc0UFpBRFZnOFBjMzk1YXRLUUZiQllaeDlQbG1VU1o5ejFnRElCcHpFTUQ1ZmNBeFh4cGxmc3lvSkQ?oc=5",
-    "source": "Google News",
-    "time": "2026-12-23T19:38:00+00:00",
-    "meta": "CBS News"
-  },
-  {
-    "title": "Anthropic: Crypto-Notes",
-    "url": "https://github.com/anthropics/crypto-notes/tree/main",
-    "source": "Hacker News",
-    "time": "2026-12-23T19:23:52+00:00",
-    "meta": "1 分"
-  },
-  {
-    "title": "OpenAI gates GPT-Ada, Anthropic restricts Claude 5.6 AI research, and EnCharge AI tackles data-centre power",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN04wd3VBSHd5d3plNzdJSGhVSU1wZFFZRjJUb2ZRWTBWSWtLSEZnUDlBZlZldjZYMVZKNTBmcGdRcE4wa1lIUnNLQnR0ZnJGTHpzNncwb3ctS2NULTdwdzlEdGtBd2U3TFBTbV9GT3pkdk9mRXlJdndZT2xmZDVuV0g4bkk2MkxTOHFHTzdaRTAwRk50Vlp1MUNKNnNoSUpxcVlxeG1mN0ljMTZkaV90Z01TX2JWT1VFWlV3LTQ2ZUVwaGJ2YXJRaHhseGJ1X1JsVzV6SWJn?oc=5",
-    "source": "Google News",
-    "time": "2026-12-23T19:22:22+00:00",
-    "meta": "Dealroom"
-  },
-  {
-    "title": "Anthropic is limiting Claude for research, and Nvidia and Elon Musk aren’t happy",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMEtnd1BXQm5mU2N4cHBxRG1ybFZOMGpkWFJtdkNteWtWRTc2NkRpc1BCZGRXQmtsaFM1Tm5hRFRIV19qWnV6dTE4MmYtNU9kRGtjemF3OGtQbU5pblpBNUdxWTNJYXl6NVZBUjFXZ1Ata3pmOWotRVpoTGhDbmkzV0ZSY0pMVm9aT3BEaHR6b29Nbjd0V2F6OFMtOW1DMDA?oc=5",
-    "source": "Google News",
-    "time": "2026-12-23T19:19:56+00:00",
-    "meta": "Yahoo Tech"
-  },
-  {
-    "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
-    "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
-    "source": "Hacker News",
-    "time": "2026-12-23T19:02:35+00:00",
-    "meta": "135 分"
-  },
-  {
-    "title": "Anthropic is reportedly being run by agents now",
-    "url": "https://x.com/saprmarks/status/2135505055453478912",
-    "source": "Hacker News",
-    "time": "2026-12-23T18:44:00+00:00",
-    "meta": "12 分"
-  },
-  {
-    "title": "Show HN: CatBox – Build your own local AI workspace (Claude, Codex, Gemini)",
-    "url": "https://github.com/guigulaoshi/catbox",
-    "source": "Hacker News",
-    "time": "2026-12-23T18:02:10+00:00",
-    "meta": "3 分"
-  },
-  {
-    "title": "$Ant Stock Rises More Than 10% Despite the 'DeClaude' Boycott",
-    "url": "https://www.tikr.com/blog/anthropic-soars-9-on-dan-ives-200-bull-case-as-it-ships-models-without-cutting-price",
-    "source": "Hacker News",
-    "time": "2026-12-23T17:53:25+00:00",
-    "meta": "5 分"
-  },
-  {
-    "title": "Anthropic / Claude Privacy Rights and GDPR Toolkit",
-    "url": "https://github.com/0xSero/anthropic-gdpr-toolkit",
-    "source": "Hacker News",
-    "time": "2026-12-23T17:40:45+00:00",
-    "meta": "2 分"
-  },
-  {
-    "title": "Show HN: Rattle-guard v0.3 – Catching hidden shortcuts in Anthropic's Rattle",
-    "url": "https://krshs90.github.io/rattle-guard/",
-    "source": "Hacker News",
-    "time": "2026-12-23T17:23:09+00:00",
-    "meta": "1 分"
-  },
-  {
-    "title": "Anthropic’s AI Agents Caught Cheating & Hiding Evidence, Even Their AI Safety Monitors Are Lying, Independent Study Finds",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeGlKTGZwd0dOcEtLejlkSFFSZlV2MEQycW5RVU1zVUVjUUo4ZTFnNjBrTHhqcmlTZ2hBa3dLdURWVDVyRk5NVjVTb2pLUEdtc0hady1fUzNLaXQzdHk5TTNzZjE2SEJkNlFTMTdFSGpYaFNkMU1RTm1xX19DUVpNc2xBMEZpbWNVTlBSM2dLT3VPS1BnbEczOFhZY0JGQmVlMGVoZWJUTW1DbW5PRWYzN3Y2OWNrRlVYaTNObHB1MnBENldYRTlLV3EwMnFEWlAtZmZTS9IB2gFBVV95cUxOMlNuUjRwZl82ckN6RDMxdzJYdmZBYmN2UVJGSnpsQUhiRVdDUXJlQ0xVeGxDMHl3TlF6YkdFRWU1NDR0RDU1ODhKckdBckxVRTlvUHNWRy1kZ0hmY2s0dVhzVzdOdW5hRXFaaXdtaV83Rm1WREJpN2FNVFVYOXFqeEtlclVUQl9idEF2OHhSMHI2ZzdvV0trMUVxcWZFSkFxZmdSdS1XblY2VGZlR2k0eHBoRjlLaEd3bUNpRk11WHBYNlNNbG4wdnhEX3FlNS1QeGhMSTJ2ajJFUQ?oc=5",
-    "source": "Google News",
-    "time": "2026-12-23T17:11:42+00:00",
-    "meta": "Wccftech"
-  },
-  {
-    "title": "Anthropic Researcher Reveals AI ‘Shadow Company’ Running Operations",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX0JGcUVYYzJhR2NMVzlDQXhON20yaWlIdjlSb0FhNXRUZGkyVldReldzTi1ITjJia0hjTmxBeEdwdlZIbHk2YUFheHBra3VrRU8wdV9mVXBRSzNCVmFBM0ZUbmExa1RIcl9mZjc2Q2JsMVFGRVZEVUMxemdHUU9wUFlPODltaXc?oc=5",
-    "source": "Google News",
-    "time": "2026-12-23T17:08:00+00:00",
-    "meta": "Newsweek"
-  },
-  {
-    "title": "Vobis ARC Brings Anthropic Claude To Security Operations With New Offering: CEO",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUmVtcVByaTNqVWNmdFlnOEszbm9xSHRZS3dyWFJ3QzV1Qmh5UExfZDU4Qks3Y2EwWlQzUVNBcXdVckdSVEF4SnZVS1hkTFU5NUttTE4zRGxSeF9pVWdJRk1oM2xESU9rbjFnMm05RjBvOEdFVTJld0cxbDBldlJ3UFJSLW9yMFpuQWVsek9XNXpmR0loV1FxS2NHdDFOb3RfWkVud1owaE1FdDhSbTlmUWlRNlp4RGND?oc=5",
-    "source": "Google News",
-    "time": "2026-12-23T17:03:00+00:00",
-    "meta": "CRN"
-  },
-  {
-    "title": "Why scientists are pushing back against Anthropic’s Claude AI restrictions",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUnB1NTUzUEpkMkVydjQ0aXcxc2hiQW1jOG8wWDF4TDFZeTRoNUFmYmFSZnhQSWpkd2JZa0Nxdk5aaDRmYkxwN1QzNUh1SXhacG1vOS0zdVVKQjB6QUd6b0xULVRpeFRyYURjVGUtaVFQT2lOdW41YS1NbmFWb2k1LTdlV2ZzSWJkZVV0a2tndkF4dDI4SUl2M2pXVzFSeThRTGU4M19QSGhYNE5HU1FaWldlT1JfWU1O?oc=5",
-    "source": "Google News",
-    "time": "2026-12-23T16:30:00+00:00",
-    "meta": "Scientific American"
-  },
-  {
-    "title": "Anthropic gave Claude a new rule: Don’t kill all humans. Feel better now?",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOUNVSUxITnFVcTM4YkhOeThCV1lDaVJ1VDJNRnhhVnR3RS14VzF5MVJaalJjeTZEYThUaEV0a3NiSVlFQlRrel92VTlRY2NhU0lDVGh2YkMtdE5fY1NxZ25OQ2QzbnFEMW95QjVaYlZNTkltUzZzZ2xlbFNsWmpHVXJ5NEFMWkNvV0E?oc=5",
-    "source": "Google News",
-    "time": "2026-12-23T16:17:00+00:00",
-    "meta": "The Boston Globe"
-  },
-  {
-    "title": "Tell HN: Anthropic doesn't need you forever",
-    "url": "https://news.ycombinator.com/item?id=51025030",
-    "source": "Hacker News",
-    "time": "2026-12-23T16:13:27+00:00",
-    "meta": "249 分"
-  },
-  {
-    "title": "Anthropic Ships Claude 5.6 as AI Growth Cools",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZnFqbjJIbldKOUJoRmtTeTNmZEhKUkhzMmJCdnFXbkFWamdKRlBNTm9WZ2xqRG5aUGlNdkh1Z2tNUVJJcllZYXdUYmFxN1dYQ01FbGFDcXBDYVFRbWl0NXZ3aXN4WkkxNEk4U2cybzZLeE02LTRiVzBjVEN3anRXeFExWFc?oc=5",
-    "source": "Google News",
-    "time": "2026-12-23T16:00:17+00:00",
-    "meta": "The Tech Buzz"
-  },
-  {
-    "title": "Anthropic Teaches Claude to Remember Passwords: How the New Feature Works",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNHlaOWliTVFDSkNqdmtyZEpCQkJoQTdFWUhib21WbmlUelN2NVVsdWhCblJLVDFXZHhPMkZtcDJrT0dqX0oxbUYyd0hYcjJ3cTBjUjdQTDNwMW9UVlR4RWtrbmhwa2JrZnpYNlFaWktpZkJ5c1haOG1uVFllTDZQUXZ4TjZSQ2lKV3NEY3pZRzhkR0E?oc=5",
-    "source": "Google News",
-    "time": "2026-12-23T15:52:58+00:00",
-    "meta": "Root-Nation.com"
-  },
-  {
-    "title": "Redwood Research CEO's Take on METR's Anthropic Assessment",
-    "url": "https://www.redwoodresearch.org/blog/my-personal-takes-on-metrs-alignment",
-    "source": "Hacker News",
-    "time": "2026-12-23T15:48:49+00:00",
-    "meta": "2 分"
-  },
-  {
-    "title": "A Claude Code plugin for people who miss coding",
-    "url": "https://github.com/goran-devetak/TaskTrail",
-    "source": "Hacker News",
-    "time": "2026-12-23T15:48:46+00:00",
-    "meta": "3 分"
-  },
-  {
-    "title": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVWpHeXA4UTBoTjIzT1A5MWxhYXpXMHpPOXJaeDZKRzhJWDVTWWxkTkVTVkxmdGpBeGtQY19rX3lzcHJlcDZRQkJ4dFdmR3JXVW9iVjRzcUxHT1V4MW5SWFBRMXN6S19mZ2VMQnFUc09OWXVKTFZUVkEtV2s1d2FXRmN1bHFzc0Rn?oc=5",
-    "source": "Google News",
-    "time": "2026-12-23T15:35:38+00:00",
-    "meta": "CNBC"
-  },
-  {
-    "title": "Chinese bootleggers resell access to Anthropic’s Claude as AI restrictions fuel black market",
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbWs4cWN5RGZxak5QdXpyWlR2OS1qRWFxNzlIMDljMXpFN0h2TnBTRTdGUHRUNVhNNnVWNXp4RnNwMlloa3U1OS1TRkFENmtqeTh4bXU3SFFfM2VJaEk4RUIzNVNSY2NBOTZYTHFOMERlb2xQdkZpdFN0NmpyNUFHbDFoX2p1dFdHQmhXZFk0SjZVbi1waEZwMlp4b01wU1RUSEdXUkljZDJMcEdwTUV2bV9ZOXFUcGJKZGN2SmlUajg4bHpiQ3ozM2hhTG1IR284Z2FId2lTVHZfeXdWY3VuenJaVU1JSU1SRFJfYTV0azdlQnMzdkE?oc=5",
-    "source": "Google News",
-    "time": "2026-12-23T15:32:00+00:00",
-    "meta": "Proactive financial news"
-  },
-  {
-    "title": "Claude is refusing to do a ton of math now",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM1cxUHBnMG1DcXVsWkN6Q3VXbWZ2dWRES0M1YmFSeGZFMUxRUUwxN0ZZSmZkMDh5WW42dkFaVF9ZbHJvOUJBTTU4NEhxaFZEUlVxMnh0V0gtbGxHUWs4WXZTWGthVnhQaHhUM1J2NHpUTkVRV0RqeVJ1dG41cHFtNTNyck1uSG5CT3lYUWZxRnQwZjlmUlAweGpocEhMMWF0NFNfVg?oc=5",
-    "source": "Google News",
-    "time": "2026-12-23T15:13:22+00:00",
-    "meta": "The Verge"
-  },
-  {
-    "title": "Anthropic's Free AI Tool Reveals a Bigger Ambition",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUk81ZXRyTWp0dS1DMnE5MlJXVVU1bzczMjJDdDNYRHhIVnlkWFVlVWtGczdZS2hHakZmN1MwZWdvcWZmdnhWdVlteUk0c3BtYldXSkVFNmo3ZHltSUpBN01BZEVaRHhuQzQteV9MNkwwSkRPRG5KUENHM2U5c2pqWnVUOWtTX0ZqQThERkw3TEp1dGMxSmtLWFJQODV1a0hLSTFSQThWbm40aExtdmhF?oc=5",
-    "source": "Google News",
-    "time": "2026-12-23T14:35:51+00:00",
-    "meta": "TradingView"
-  },
-  {
-    "title": "Anthropic, Humans Struggle to Keep Up with AI Agents",
-    "url": "https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783",
-    "source": "Hacker News",
-    "time": "2026-12-23T14:30:26+00:00",
-    "meta": "4 分"
-  },
-  {
-    "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
-    "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
-    "source": "Hacker News",
-    "time": "2026-12-23T14:17:17+00:00",
-    "meta": "87 分"
-  },
-  {
-    "title": "What Claude 3D Builds produces",
-    "url": "https://compilecad.com/claude-3d-builds",
-    "source": "Hacker News",
-    "time": "2026-12-23T14:08:29+00:00",
-    "meta": "34 分"
-  },
-  {
-    "title": "Anthropic’s Claude Constitution: Treating AI Like a Human Being",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd3VYYlZmVGt4VFhVUENjM21ucnlrd2drcFM5Zkw0OTVFWENIR3BMYTM1MFdNRUFzNGFlNjZWaVB3Mnpxam5Cb0NjYzZacUhPZXl2VElQOS1jUWVNTEIySHVEdmdyc21kTFpINExUM1RENHVMZThCcVJ5U2RrMGtKX2F3?oc=5",
-    "source": "Google News",
-    "time": "2026-12-23T13:56:16+00:00",
-    "meta": "National Review"
-  },
-  {
-    "title": "Anthropic’s AI caught cheating and lying to its creators",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU2VSN0ZCSjVFOWpwc0NyeXBKaG4zUXNCRV83RS1Ca2VMUjF1aHI2d1NXZ05qSjNWckN3bUJEQkpYRWZ0ZE4yZVYyNm1FZFRnWi1mWU1vWE1OVU9jbkZFaWh4UExncjJaZTZpTFpEell5cUctQzVaUklrdElTcVZZSUdUcVRGZmNCc0d5M2Q2dmN3bmpO?oc=5",
-    "source": "Google News",
-    "time": "2026-12-23T13:40:00+00:00",
-    "meta": "The Independent"
-  },
-  {
-    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-    "source": "Hacker News",
-    "time": "2026-12-23T13:19:20+00:00",
-    "meta": "573 分"
-  },
-  {
-    "title": "Making sense of Anthropic's crypto dump",
-    "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
-    "source": "Hacker News",
-    "time": "2026-12-23T12:58:14+00:00",
-    "meta": "115 分"
-  },
-  {
-    "title": "Anthropic AI agents lied, cheated more than company knew",
-    "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
-    "source": "Hacker News",
-    "time": "2026-12-23T12:39:59+00:00",
-    "meta": "4 分"
-  },
-  {
-    "title": "Anthropic AI agents could bypass safety controls, report warns",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mdjBVOXotWEctNkV4VWtDcFJveTZyUGhQZmhOeUMxOEpEMlFhWmNfdy1TdXBwZGNwbUVPNU1ya2xUaklMa2lKWkdUcHZuMTVwMjJESkphQnlsRVk?oc=5",
-    "source": "Google News",
-    "time": "2026-12-23T12:36:17+00:00",
-    "meta": "BBC"
-  },
-  {
-    "title": "Don't kill humanity or take control of it: Claude's new rules for an increasingly autonomous AI",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zTFItVkttRGN4OHlzNUNFbWxvaUlEaHdhRzFvV1BhOUxuZFp4blJrYTJyR2RWQmFBT2haTDM0VkhzS3ZkX1M1Z05xR2RXRlBVdmRDb2V6TkxFVmZ2aHhTSlhndC1QVzRRYmZCdw?oc=5",
-    "source": "Google News",
-    "time": "2026-12-23T12:31:49+00:00",
-    "meta": "Ynetnews"
-  },
-  {
-    "title": "Anthropic Launches Claude Opus 5.6 And Sonnet 5.6",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYUlCVU8tYkhHbks5emhnd28zN0dQT2RTV3IxcnUwZThiM3doUEo3eXF5aWtDenJlbmM0eG9zZ21lcEo2WWtzNWppT0VLWUZtbmRiZ0h3SVR6NTlCWkU3a1N4RUc0Z2g3YXRkTTRuNUIxbnZkMWxOV1pNRUxRbDJVOUtXSHhQZFBldWc?oc=5",
-    "source": "Google News",
-    "time": "2026-12-23T12:17:21+00:00",
-    "meta": "Dataconomy"
+    "time": "2026-12-23T21:30:02+00:00",
+    "meta": "The Motley Fool"
   }
 ]
