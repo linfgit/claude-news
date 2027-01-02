@@ -1,422 +1,422 @@
 [
   {
-    "title": "Claude Fable refused deep research on Peptides, Cell engineering and mRNA",
-    "url": "https://news.ycombinator.com/item?id=51143507",
-    "source": "Hacker News",
-    "time": "2027-01-01T06:10:30+00:00",
-    "meta": "1 分"
-  },
-  {
-    "title": "Echiiiro453/muse-gateway — Unofficial, browser-free gateway for a Meta Muse session. Connect OpenCode, Claude Code and Codex through local OpenAI- and Anthropic-compatible APIs with native tool calling, media and real-time voice.",
-    "url": "https://github.com/Echiiiro453/muse-gateway",
-    "source": "GitHub",
-    "time": "2027-01-01T06:07:01+00:00",
-    "meta": "22 ⭐"
-  },
-  {
-    "title": "anthropics/claude-plugins-official — Official, Anthropic-managed directory of high quality Claude Code Plugins.",
-    "url": "https://github.com/anthropics/claude-plugins-official",
-    "source": "GitHub",
-    "time": "2027-01-01T06:04:48+00:00",
-    "meta": "51048 ⭐"
-  },
-  {
-    "title": "promptfoo/promptfoo — Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.",
-    "url": "https://github.com/promptfoo/promptfoo",
-    "source": "GitHub",
-    "time": "2027-01-01T05:58:59+00:00",
-    "meta": "29105 ⭐"
-  },
-  {
-    "title": "Claude privacy lapses: Anthropic promises data safeguards, vendor audits",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSUhZOWpuQmR2ZENjMndEVldJSm9fdmZLWWE3aUQzbkJVVzNUUklWTWw0cjNPMm5zVmZNMGFRd1JwaGY3VnhtRVA2Vms0VlFxRTU0dEJrZjJzT1NaazlsSHFKTWtZWTBlRzFVc1daTGlGRlNWWGpXa3BrSmR2X0lCbDVjRWZ1N2pnM21Ib0M0N0hYYlJFQVBLemFOeG9RVTI0NElPcXJKRXNMUGpvbXp6VHNLczNxUllBWGZSYjh0SUlCekN3QzB1YWdyVm1UZTFydXo3T1pwUERicDJpY1R4TG1ISFYtV1ZXZkFRYTVfQmvSAfYBQVVfeXFMTU03bnRoc0FUblc5Qm1XUVNfbVlCX2IyQmdjTm5SYk1vd2FUOW5KN0daSXdDbWhxa0ZNM1dCUjZPSm5ycGIxUUIyS1dBY2c0NWQ4dVhpbUYwNDRFdTdKR3VfRW9nY1Y2TUZsVkhzX0NJd3F2b2VabTl6TkNNMkU2c3B5T3hBc3NmNVg0ZFBIMHN2c0dOeV9kT2k2RGE0cmx0WFExNmtWMFV3V1FiZkRvdlNhTHkyRUt4NkpjckhibzV5c0JxUE5qdnpWYmpJUTcxTWJ3WWd1c3VLUjEwQ1E3TUZwVHRab0dPTE1uN1NMYmRnQ0lLZU5R?oc=5",
+    "title": "Anthropic’s Claude privacy row deepens: What new tracking tools have researchers uncovered?",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVGxBbUIzTktVYkdMUUhzYmVmTGdObXptOFhEaEtVNk4yUUFzVnlibnA3ajNiOW5HMjFXSFhrX01kLTVjOERmZU1SLWx3MzFCajlWbHhsZUU0SFJMdjhGdFJCdzNWdnVUOUxPc1NEZWdJNFF3Ymhkam96bWVxdVNtYXdrSFE5NG8yZkc4UHhJZTRZTGJPSnVsUG1oSFFKdWxuRDZTcVlUaDc1YjlKRVlKTUVNSm95b1ktbUhmQkg4bWsya2pORjVBdm5UakVhSXdzMGxkVHptcEFhRmtvQXc?oc=5",
     "source": "Google News",
-    "time": "2027-01-01T05:58:38+00:00",
-    "meta": "Business Standard"
+    "time": "2027-01-02T05:21:55+00:00",
+    "meta": "The Indian Express"
   },
   {
-    "title": "sakamossan/claudepp — Unofficial tool that launches interactive Claude Code sessions from the command line, without `claude -p`. Not affiliated with Anthropic.",
-    "url": "https://github.com/sakamossan/claudepp",
+    "title": "Ianzhyh/workbuddy-to-dsh — 把本机 WorkBuddy 桌面端已登录的模型（DeepSeek / GLM / Kimi / MiniMax 等）变成本地的 OpenAI 与 Anthropic 兼容接口 —— Claude Code / opencode / Cursor / Trae / Cherry Studio / LobeChat 等任意支持自定义 Base URL 的客户端可直连。附网页控制台与 DeepSeek Harness 原生插件。零依赖，仅监听 127.0.0.1。",
+    "url": "https://github.com/Ianzhyh/workbuddy-to-dsh",
     "source": "GitHub",
-    "time": "2027-01-01T05:56:30+00:00",
+    "time": "2027-01-02T05:05:36+00:00",
+    "meta": "152 ⭐"
+  },
+  {
+    "title": "different-ai/openwork — The open-source alternative to Anthropic Work Suite (Claude Cowork, Duet, Claude Tag)",
+    "url": "https://github.com/different-ai/openwork",
+    "source": "GitHub",
+    "time": "2027-01-02T05:05:09+00:00",
+    "meta": "24965 ⭐"
+  },
+  {
+    "title": "SpaceX Accused of Training Grok on Claude Outputs as Musk Pushes Back",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MMzVLTk1CVnJaZnQtLVl2aEI0dkU1SWVJUDM0cVRRRHJuTDVaMzJqVE0xZnJFdTMwSXZReFZGQnVIMUVPX2dxRUVrY0swSGdKTmpJ?oc=5",
+    "source": "Google News",
+    "time": "2027-01-02T04:55:21+00:00",
+    "meta": "Wowtale"
+  },
+  {
+    "title": "hesreallyhim/awesome-claude-code — A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
+    "url": "https://github.com/hesreallyhim/awesome-claude-code",
+    "source": "GitHub",
+    "time": "2027-01-02T04:48:34+00:00",
+    "meta": "61249 ⭐"
+  },
+  {
+    "title": "Anthropic shared chat titles and location data with Sift for 18 months",
+    "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+    "source": "Hacker News",
+    "time": "2027-01-02T04:25:13+00:00",
+    "meta": "9 分"
+  },
+  {
+    "title": "miav-cloud/miav-api-examples — Public API integration examples for Miav Cloud — flat-rate Claude Opus 5.6 & GPT-6.2 Sol via Anthropic (/v1/messages) and OpenAI (/v1/chat/completions) SDKs.",
+    "url": "https://github.com/miav-cloud/miav-api-examples",
+    "source": "GitHub",
+    "time": "2027-01-02T04:03:45+00:00",
+    "meta": "0 ⭐"
+  },
+  {
+    "title": "alexchlou/codex-for-legal — Unofficial Codex adaptation of Anthropic’s Claude for Legal workflows with local playbook templates.",
+    "url": "https://github.com/alexchlou/codex-for-legal",
+    "source": "GitHub",
+    "time": "2027-01-02T03:53:42+00:00",
     "meta": "2 ⭐"
   },
   {
-    "title": "Anthropic Audits Data Practices After Sending Claude Data to Sift",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQczJaM1VDcWRna05aYmRtYjJCc1NMR0pBaE53Y0FxM0UyOVJLTDhxU2Z6YmRWNTNYMGVyRnZqdWp4MGpUeG1GZDlzYTZJelpXRm84RTliczc2WXF6d21KRUVsZlpWa0kzZ1FiTGZ5RGM4X01WN1EzSk4tLTJ0ZlZjRExxc0JKc0toT2c5UXdGRmFkQ01TbkVtOXM1bjVnbWdMZ09tZFExVXFib2E1VmV3Q3BlVXZuUUJIWGI2ZzFlSE8tUQ?oc=5",
+    "title": "Anthropic admits Claude privacy lapse involving chat titles",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdUdUbGp5RnZKd1k4Tlk1eVJBWkNBNUpDVWctSHp3VndWOUtWRENfWEo2R2pqT2FyQzJyNlRPNGkxOW56cVNXczJxbkFKb196bXdUOU5KdXFFbDF2elNtdWRiaUFaN255SG5faUk3WV95RnhzX3FBVjdNb3hKNWdjMndkSTFZWkZSbTlucnRaMHFwNk1aT09nT3JR?oc=5",
     "source": "Google News",
-    "time": "2027-01-01T05:41:00+00:00",
-    "meta": "ClashReport"
+    "time": "2027-01-02T03:53:00+00:00",
+    "meta": "Interesting Engineering"
   },
   {
-    "title": "Musk’s SpaceX shares fall after engineers were caught using rival AI chatbot Claude",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQODBUV3Fvb3cza05RbUprNXRUYTd6Q2gxeHhJeW10UGc2TS1aSFdXeTFtcFhBZmNKdHRpb2trUENZaXFLYjdwOXlUN1piZS01V0JRSFJ2ZHUxeHJPUzB0V2xmQTBQeVg2M0o5cmFhWXd6U2hjbFVZRmswbzhtY284cHdfOElZbDRWRUdmZEhxYUE4RUdHSDhSVXhjdGpoNzFMS0JiRkVxWWY3UXhOajllcWwtOWU4cTVYX1BIbXZMOVIwQdIBvgFBVV95cUxNbDhKLS1yVlF3cDdSMUU0NEthNHdwRXluQmdGaU93a0t6Zk9ISnM0TV9VZnVIUlZ0X042aHdMSEZFVmpYUElubkVlQ2FXUnJHMG9uX1FMUDFfOC1RaWhRdGNiV1BXS2djc3k0VjdGLUFwdU5tVzB4U2R0NEFiUkFPejdVRFpRS0QzTDRwRVFtZkJyWVNMUVlNSHZJQjBXbmlFNlNNQXhsRFY0UVdFQnJPLXhJb1d0aXNVWlZ1TFF3?oc=5",
-    "source": "Google News",
-    "time": "2027-01-01T05:34:00+00:00",
-    "meta": "The News International"
-  },
-  {
-    "title": "Anthropic Sent AI Conversation Titles to External Company for 2 and a Half Years",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNGVTUGRuR1c5UHpQcHpralQ4cEozNFhPX2NOeXVYa2tUbUNteHRLRUN1WWZ6M1RZaHpMaUZBekFMRndFY3NJLTZSXzR5U2RnZEo4aXZJU09Yb2h4T0FRUW13TGtoMklsd3g4ajUwdGNaRWd5ZldQRFhyWnZyZFcwczhMZkFJMUNk?oc=5",
-    "source": "Google News",
-    "time": "2027-01-01T05:33:30+00:00",
-    "meta": "조선일보"
-  },
-  {
-    "title": "inematds/declaude2 — Pânico na Anthropic e o De-Claude: o que é fato, um programa que procura rastro do teste escondido no Claude Desktop e o que fazer hoje. PT/EN/ES.",
-    "url": "https://github.com/inematds/declaude2",
-    "source": "GitHub",
-    "time": "2027-01-01T05:32:40+00:00",
-    "meta": "0 ⭐"
-  },
-  {
-    "title": "pikybout-ops/chatgpt-claude — One window for ChatGPT and Claude, using your own accounts. Fan-made, not made or approved by OpenAI or Anthropic.",
-    "url": "https://github.com/pikybout-ops/chatgpt-claude",
-    "source": "GitHub",
-    "time": "2027-01-01T05:12:19+00:00",
-    "meta": "0 ⭐"
-  },
-  {
-    "title": "Anthropic's Indian-Origin Engineering Head Rahul Patil Apologises Over Claude Privacy. What Happened?",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeTdKQVVWZWZfUVVuMEdyNFdEOTlacGtxcFNaVUhlcTBhbDdrMnh6dWxtVnNXLXBZNEh5M3lyXzM3WGJVckZSUXlYT0NZOHN5OUl6UG1LNWdVUDdtQ3Q0cGUwTXpLTFRNOEo1ekV4NDhocnJXRTNSdVpEMWdHVjl5cTg4c281RExZenVOSDV6NkNQcVpoTzEwakk5a3ZvZlBSZXpWLWlYRlBzNmJKdDdTQTYxX0p3Q1NnVkhaNEpHTk1mb2xEUmdyVFFaWG5BYjZjem9JZ2dGcGRxUdIB4gFBVV95cUxOckM4ODZUM2Q4NVotMkVXWlNTY0FuS3drZjJMcmktbU5GUXlrV1k1d09QcmkzdWVaemQ1bUU2UlloNmIwS3EyT3BDRDA1NHh2eXZhMFBLSFpycmJKMUM0U0RnSmZtaFMyZXJHaER6V0hKVmtPREtyTkFWX2ZXUG5FeExqYml2bXBkclZvQUlPOU5FTVUwREw1UjlfQTlCZy1keGVGSXp4cG9GSEVRaEZMN09qTlJ4RDdGSmZlRDRRc3ZPcHRhUG4xUGVwUkV5Z1JoY3A4dnAxa2thSEt6aWZtcEtR?oc=5",
-    "source": "Google News",
-    "time": "2027-01-01T04:43:37+00:00",
-    "meta": "NDTV"
-  },
-  {
-    "title": "asmitamitra/MultiAgent-contract-analyzer — A multiagent contract analyzer for analyzing deal documents with LangGraph and Anthropic Claude models. It extracts document structure, identifies lifecycle obligations and risks, runs applicable compliance checks, and produces an executive summary.",
-    "url": "https://github.com/asmitamitra/MultiAgent-contract-analyzer",
-    "source": "GitHub",
-    "time": "2027-01-01T04:32:28+00:00",
-    "meta": "0 ⭐"
-  },
-  {
-    "title": "sander-i/privacy-gate — Cross-platform AI privacy masking & multi-tier cost-routing gateway for Claude Code / Anthropic-compatible APIs",
-    "url": "https://github.com/sander-i/privacy-gate",
-    "source": "GitHub",
-    "time": "2027-01-01T03:50:48+00:00",
-    "meta": "0 ⭐"
-  },
-  {
-    "title": "Anthropic CTO Apologizes for Claude Privacy Lapses and Launches Audits",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZEFqbmZlUHZXUG9pdTJoREJqWGY0WDJEdTgzRWMtQkZBWmE1bG9KNWV5VzBVWVQ1cnc0N1EySm5xdXZya19LZTV3SlRrWWQ5bEY0TUhReVhSTmJCZTROWFlpU1ZuVWgyT1FNUVBlaHZMdGU0Z29qVGVaRHVCR3FyQThPd0I1NDZGdW5BZkJUM2d0RUJtSWVB?oc=5",
-    "source": "Google News",
-    "time": "2027-01-01T03:39:07+00:00",
-    "meta": "Unite.AI"
-  },
-  {
-    "title": "Claude is back up: Anthropic confirms outage over after 9 hours and 45 minutes",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb29fcF92ODBUdGJER3FRMjR0aHVPalFJWVgxYUw3MDZkSkpiWkVTbDBYOVQyNXVRYXlTMEdUZ2xJbFpYRWdUdnpxMldHZE5SektCY0NuMjFuNlhaWGNKS2QtWnNyY0p2clFXNnhPR3pOc202bGN3U1ZfX2ZvOGxlSTJiZ3ZDR1B0cGpWZmktNWQ?oc=5",
-    "source": "Google News",
-    "time": "2027-01-01T03:35:14+00:00",
-    "meta": "PC Guide"
-  },
-  {
-    "title": "2 Users Sue Anthropic Over Claude Desktop’s Umber Finch",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTI4LUZQZ2N2ZTRqSkNUM0lUa3oxelNQd1Zadjh5cjV1b0hxQkRLWFdLYzF3Q3FyeDV3Vjk4VlhKNGU5b3U4Y2pxU1lFcC1pQkJfbDIzeHU1enBoQ3dwWFNZeVRGZVZESkpnMGw5eG5oeWpXSnNPcFEzbWhhZkdYcFNPTjl0ZGJ1YWZtM25QSkFHc3B1aEZxLXpOdE9nczU5UlE?oc=5",
-    "source": "Google News",
-    "time": "2027-01-01T03:34:01+00:00",
-    "meta": "shattered.io"
-  },
-  {
-    "title": "Anthropic acknowledges sending Claude chat titles to fraud-prevention vendor",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRkVzbGNuUGhPS2ZKRm9IMHV4OGRpQzZVY24taVRrWlltbnN6VlhUbmhhOXBJVTNyeFNNNTdBMjJadlI0cGIxU0JNd3FCRnF5ZDFLZkc0WEhmUXU2RU9RTkZyeFAtZ2xjeUFQSnh6MEVNZVVOVnRrSEc0UEV3N0hIWWhWdGV3Q0JOcGplMnNNMFJGZkNTR24yOEFLcl9nd20zTHMwdXVzNElBYkM4eTFJ?oc=5",
-    "source": "Google News",
-    "time": "2027-01-01T03:22:00+00:00",
-    "meta": "Superpower Daily"
-  },
-  {
-    "title": "Anthropic engineering head apologises over Claude privacy lapses, promises changes in 2027",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUVFZXzhDNFZFaTBjN0dtNW1sVUZFTUJDdnRWZmNvZHRwZTRwN3BLLWlaWmNlaFlqRFBNMkVLSk9PbEdjLXJUVTF0SUxEd0lnNjVZcmV0QUJaMTFmNjJmbHlPckYtXzMwOEhQakJnTXo1clNxbGYwdWJITVdUamNXeDR4RHp2M0NVc2ZhRkZBejlmV2ZKN3FDZUlPandGRmFWZERTWmlIMmdqSk9rOGE0bFRKaTZzQS1jM3FEMXM3cUU1Q2loRXZGMEFLWGV0cHPSAdQBQVVfeXFMTmFValkydW9sYjlzY0JPSkpVZExrZmF4SjA3cGJBNWMtcEZZZnQ2X1pjWVJYLXRDbWgzVklXbUV4blVZQWJQLTZCOWZDTVNSWHZPdnhJMjR3NzRUa00tV285bzBFeHBkU3hvMVBKUWhNamtjR1dDaDB2RWNzOHdxYmNOVGRRWHdNNU9DS1Y2Y0xTTVE0MkRLZURheTUxcUxlRVpoQUZWNVJ3RGNuR3NSUzVFNGFjeU5HUFhqYTRYQ3kwNmNxa1pHVGFOaE13VlBQRTV4Qkk?oc=5",
-    "source": "Google News",
-    "time": "2027-01-01T03:13:42+00:00",
-    "meta": "Firstpost"
-  },
-  {
-    "title": "Anthropic Discloses Erroneous Sharing of Claude Data With Sift",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRU12ZmMyMG9fc3pKUHRsWW5fa0lQOUxkZGFBUkt3WlhBWkdyalRfNnRrSHU1bl9waGNYRmtRUkZzTUp6eldScHZ1ZUNseWdfNzBrREp1U1QyUGFfcnFvOU5Bc25pVEdnbXhjT3MzQkpIcVlZRmFNZ0FYYnBRNmdUeFUxNEJFc2lIcHhEVQ?oc=5",
-    "source": "Google News",
-    "time": "2027-01-01T03:13:01+00:00",
-    "meta": "Unite.AI"
-  },
-  {
-    "title": "Claude's office suite is a logical step toward workplace slopification",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "title": "What is stopping you from running 10x Claude sessions?",
+    "url": "https://github.com/trailhq/Trail-Code",
     "source": "Hacker News",
-    "time": "2027-01-01T02:48:59+00:00",
+    "time": "2027-01-02T03:25:01+00:00",
     "meta": "2 分"
   },
   {
-    "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-    "url": "https://pathguided.com/reports/workhorses",
-    "source": "Hacker News",
-    "time": "2027-01-01T02:27:19+00:00",
-    "meta": "60 分"
+    "title": "wnzai/magpie-rust — Magpie-Rust — Independent local AI gateway for Claude Code, Codex, OpenCode and Gemini CLI. Route OpenAI and Anthropic requests, track tokens, limit task costs and switch providers on 429. Built in Rust. Unaffiliated with yetone/magpie.",
+    "url": "https://github.com/wnzai/magpie-rust",
+    "source": "GitHub",
+    "time": "2027-01-02T03:12:06+00:00",
+    "meta": "51 ⭐"
   },
   {
-    "title": "Anthropic CTO on recent privacy incidents: \"We didn't meet that bar\"",
-    "url": "https://twitter.com/anthropicai/status/2138823724597948788",
-    "source": "Hacker News",
-    "time": "2027-01-01T02:25:45+00:00",
-    "meta": "15 分"
-  },
-  {
-    "title": "Anthropic Cuts Off SpaceX After Engineers Caught Using Its AI to Train Grok",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaG9qSldnVTZhejFFcmh3V3B0dGpZbzRLdWdjOWRkM2NzbWdjUzVCTXY0THdjNl9GRlZlNkFlZi13eV9BRGdmWS1kYkRVblVnVVRvby05RzNpeEFYME0xaTdEd1pKYzYySWxPYm1aNjBodThIZlNydFhWdUVSdElqaUJsTDJ1a3NZYUFsVHFad1RVd0RDbDA5bmxKZ3MwaDRCOWNWbVltMXU?oc=5",
+    "title": "Anthropic apologises for sharing Claude chat, location data with vendor",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSFpmVGpVU3UxOGVrSi1DZGFuNXFqTmhXZFNBZUxxcDUzSVduUzBFdTl5WkVVdnkxdkFtRTFuWVQ2Z0pYX1dwaDBLU2kwaHZnQjhGOEZRaFhiaFdoM1MxbmZ1UWNESnY0a0tnM3VrSExJTzNvdDFvWWZPNTV3ejh2cjRSakxiWk1NZERENXgxQkZzX2wtSjJhRnlWNlRKZUw2LWpxU25HdTZRSVMxNHB0WHQxRzJpMVFhLUhqMmNJNW9DUUtOektiYk9Pb1dsLUhFRmRJaHJnR2Y5dHpLSlF3Z2djbjVXelh5UlhxS1NkNWbSAfYBQVVfeXFMTzAtbFdjNWpLT1FpaWZVM3U1bXZYcHNJTzNXZ2RTcmZmOGE2NHFLTWs2X1RQREM4eHFzNkV4R1hhS1dpemQ2bzZCN205Tks2SjA1bko4c3RPbDdMbU1uQXVIV0VnYkhiazFFMVNPZHA0NEc4OWdubXhHcFFQVzJkbEVtTVFzX010MFpTbFZvR01jZzdtejdRczZNLVJpODlOV1l3Vmh3NWxNT3ZXYzdaZ0xtNlZIVUk4R01fZkdKeXUtek1BeXkyeU02dzVRbHg1Mkl2NzhZRFlHUTV0RlJ4OGQwNzBlNDVnQ1ExaHVqeGxUWl90eXhn?oc=5",
     "source": "Google News",
-    "time": "2027-01-01T00:38:25+00:00",
-    "meta": "SFist"
+    "time": "2027-01-02T03:05:55+00:00",
+    "meta": "Business Standard"
   },
   {
-    "title": "Anthropic Opposed AI Power Concentration, but Its Strongest Tool Is 'For Us Only'",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tMU5Jd3VZbW9iTGhLZEdSTmpJaThnVTJtbS1ocGNvQTVmZld2c3FJRU8taVFVT25sR1RjeW0tcjJ0ZXlILVJvVm9mWmRYY0p2MXBFZ1dmdW9Xb3IwNmxZZjRCU3NNanA4SUNlc3R3?oc=5",
+    "title": "nejib1/Free-LLM — 98 free LLM API providers & 610+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint with failover for Claude Code, Codex, Cursor. JSON feed + Agent Skill.",
+    "url": "https://github.com/nejib1/Free-LLM",
+    "source": "GitHub",
+    "time": "2027-01-02T03:00:04+00:00",
+    "meta": "1533 ⭐"
+  },
+  {
+    "title": "Anthropic pledged to \"be transparent\" about their data collection in the future",
+    "url": "https://twitter.com/AnthropicAI/status/2138823724597948788",
+    "source": "Hacker News",
+    "time": "2027-01-02T02:16:00+00:00",
+    "meta": "4 分"
+  },
+  {
+    "title": "Anthropic Says It Sent Claude Chat Titles to Fraud Prevention Company Sift for Over 2 Years",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNakxhdXg2TXowdGc5dlZKRmZGYk9DcXMwSzNVQ3ZjRHBmc3lfNVBjQlpCT1BBSGYzZDdEME5CNXRKVGZvVHQ2ZW93aElnek5wbmtQYTctMWpUc0FmLU9hZW5BNXZ6aGh5ajRFdTV5VlNZLUFxYXk1WjhPckVSVlRNLWpleWxBeGtXS3NMRy02dzBhZnVPMGZaT25hXzhvM3ZCNjdNVnFzMWVTdjVQN2R0WVlpRTU2S21BZy00Ymhwc0h3UERKdUJLUDRJeVkycTlITndXdkN2ODM?oc=5",
     "source": "Google News",
-    "time": "2027-01-01T00:06:29+00:00",
-    "meta": "news.sbs.co.kr"
+    "time": "2027-01-02T02:09:08+00:00",
+    "meta": "Thought Catalog"
   },
   {
-    "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-    "url": "https://news.ycombinator.com/item?id=51140488",
-    "source": "Hacker News",
-    "time": "2026-12-31T23:58:38+00:00",
-    "meta": "113 分"
+    "title": "Anthropic claims that it “erroneously shared” Claude chat names and locations with Sift",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ3R5T09wdWtMM095Y0hnWUQzWEpvRTZRN05SdTRsd2paMXVVZWw0N1ZiRVU0WDU3TC1DbUdSUV9BZ0FIUVFlMjFuUUVySnI2Q3VER2tIUThSVlRBWDNaMi0tMkhYT0NBQTZZQm5zR3FpWmtWaXhvck1VTDVFOVRPWjk4bUVNSmQ0NjlIVWZkWFM2T1Q1aS1BbTRFdVo3UmlPWmFOWC1QVjRjODR6aUJpNGpYNmlMQzBL?oc=5",
+    "source": "Google News",
+    "time": "2027-01-02T02:04:00+00:00",
+    "meta": "XDA"
   },
   {
-    "title": "Hey Claude, Make This Abandoned Hardware Useful Again",
-    "url": "https://hackaday.com/2026/12/31/hey-claude-make-this-abandoned-hardware-useful-again/",
+    "title": "Ask HN: Why is Hacker News suppressing news critical of Anthropic?",
+    "url": "https://news.ycombinator.com/item?id=51154811",
     "source": "Hacker News",
-    "time": "2026-12-31T22:37:43+00:00",
+    "time": "2027-01-02T01:12:58+00:00",
     "meta": "6 分"
   },
   {
-    "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-    "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-    "source": "Hacker News",
-    "time": "2026-12-31T22:05:00+00:00",
-    "meta": "42 分"
+    "title": "Anthropic acknowledged that Claude AI compromised the privacy of its chats and transmitted location data.",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRkJGeXVacHVMSnBfaXgxYlVFOWQ1ei1NN1VRUDFtWGk4Y1g2SVg1Sm9WSlgwamxXaXRUWkVnU1ZURXA2bGYzYllOc3hQSllmT05vQllxcy1jRHZjV2hlbDBwVnZGWjVxdGVJZk1uRWFWbVN2N25JdkRQdGlUVUlpcE03cGN3Y3hwdFFFd3NQcVNJdmJwckFR?oc=5",
+    "source": "Google News",
+    "time": "2027-01-02T00:53:00+00:00",
+    "meta": "Bullying Sin Fronteras"
   },
   {
-    "title": "Ask HN: Good alternatives to Claude?",
-    "url": "https://news.ycombinator.com/item?id=51139409",
+    "title": "The Anthropic Situation Was Bad It Just Got Worse [video]",
+    "url": "https://www.youtube.com/watch?v=HGkvIC_IU-8",
     "source": "Hacker News",
-    "time": "2026-12-31T22:05:00+00:00",
-    "meta": "257 分"
+    "time": "2027-01-02T00:50:50+00:00",
+    "meta": "6 分"
   },
   {
-    "title": "Opus refusing to store any jokes about Dario or Anthropic",
-    "url": "https://www.reddit.com/r/ClaudeAI/comments/1yyc8s6/opus_refusing_to_store_any_jokes_about_dario_or/",
-    "source": "Hacker News",
-    "time": "2026-12-31T21:48:56+00:00",
-    "meta": "27 分"
+    "title": "ETtech Explainer: Why Anthropic is reviewing Claude’s privacy safeguards",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZElBclRlWXUxMk42R2E2bXppYlFIM2t6Zi1QdkJqa2pUZTVXSHZnM3pWQW1SVWVYRTlOY1BSdkZKZUY3RjJXVHlvMHJPeFJacG14djc2STlXLWl5QnpoV2w3bENLZGUtbnFEX3NzcDdfVHRocUpnWmkyMkIwVUpOa1BTQVVJVXZSekx6VkhYRjh1OU1aUXVXUkN2UW02OEhXeExkSndIUGdaeWdzaGdpaXd0bDU0Z3NGUE9Yd0Nyb3RLdUN2VlI5ZmxhWFB0eDZkdngwNC1WWnZWMnJENUczejZTcnFRWFU40gHuAUFVX3lxTE56WGx3eFdsaEtxLWVEZnN3b2pYSEZKSUFrZWFhMGRsTGNCNWpiS1pNUlJrM1hDcDViSzhhdzkwUTRGZFI2ZVFOWTNpRUNKbEJzLWZRekdYZnNlWkNnemJDQUlsT1d1RVN3VTR5alRpMDI0dEpaWS1ReHd3X0ZPZXNZeGVmVEdVWXVnTFMycWV5WXFxcGZua2JWOTAwemZDSlYwcjVfNXZUdktpZlJ5T2RmSTRCZ2x1NHB2Smc5aWVtbF9oTnhGSEdzSmNVaUp4QkNsMlJDaG5RS2VWOWQ0b09uQkdtNEZ3bmNSNnlrVEE?oc=5",
+    "source": "Google News",
+    "time": "2027-01-02T00:30:00+00:00",
+    "meta": "The Economic Times"
   },
   {
-    "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-    "url": "https://twitter.com/thdxr/status/2138493207973376212",
+    "title": "\"Google pulled an Anthropic\"; can't recommend Gemini anymore",
+    "url": "https://twitter.com/OrganicGPT/status/2139147114974199865",
     "source": "Hacker News",
-    "time": "2026-12-31T21:12:35+00:00",
-    "meta": "381 分"
+    "time": "2027-01-01T23:58:02+00:00",
+    "meta": "3 分"
+  },
+  {
+    "title": "Anthropic Hides Device Scanner In Claude Desktop",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcnNZUktjX2ZzazNQMF8tUnZ2R2dNZ2lTN1pja3pScS1FODBsVllVcHRwMEVxQmRKc1dVei0wRTJCeWNpVkVkYXVjcDhZeVE0VmdkVHAyYkg1MDNQdEhyYlpCaDlLemhDYlZFbGZKcV94aHdMaEhGMzAtWHhXSUtIRExmNjZYSEFmdHhHelFOcTVqT09ZMDEyekV3?oc=5",
+    "source": "Google News",
+    "time": "2027-01-01T23:30:42+00:00",
+    "meta": "Yahoo Tech"
+  },
+  {
+    "title": "'We’re fixing the issue for all users’: Anthropic plans audit after Claude chat titles and location data shared over years",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRXlKRVBXVU9XRmc3VnZDYWViS3Y4NXFMRzZCalBZVlJ4QklkR3gtbk5ZUlBVOVFyUEhJTEtzTnFSWmF4Y1lKWVk2WlF1V2VLVXdIRGxYWTZMMnNONlpDNU9jNnE2eWo3WDFQRG9ydDR6Z1pOZGhjNlFnMWUyOFV0U3pjenFCd3VsbDhGS2ppVkVPdllEczVuT0RMVQ?oc=5",
+    "source": "Google News",
+    "time": "2027-01-01T23:18:23+00:00",
+    "meta": "Investor Junkie"
+  },
+  {
+    "title": "Anthropic apologizes for sharing Claude chat titles and location data",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU3dVc0FQQTdlVTRwSlJCX0VtZkQtWHdHT19qYzVBR3F4cWgybzRwNFY5RW0xUWwzZjJ3eDJtYXBsUGVmYnZzZi1TcDZGWk1EWUZlbXBrVlJfM1RSdGFlTHBjS09ySEI5MTJzOVZTN2c4M2ljNnY1Q05uaHREaTY2LXMyYWMyNlE?oc=5",
+    "source": "Google News",
+    "time": "2027-01-01T23:16:25+00:00",
+    "meta": "Quartz"
+  },
+  {
+    "title": "Anthropic says some Claude user data was unintentionally shared with Sift",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPekhpV1l4aTVxb3k4MFNtaVh4NDlXNDMzVHF3LUw4anF3OEdzaHNmbjN3azRVdUpjQjl1RmdaSk9ZR0c1UXZuZWxRX3N4YnZZNWZOVnFUd3Azcm9GUzlRWk4zakdWX282aURRT0xWUDFrNzJTXzQwZEROOWczWlVXMkMyaGthQW1sXzB0ZVZtbkF5MFEyVkE?oc=5",
+    "source": "Google News",
+    "time": "2027-01-01T22:57:54+00:00",
+    "meta": "dukagjini.com"
+  },
+  {
+    "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+    "url": "https://news.ycombinator.com/item?id=51153304",
+    "source": "Hacker News",
+    "time": "2027-01-01T22:47:43+00:00",
+    "meta": "35 分"
+  },
+  {
+    "title": "Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTnVka3NVYnNlODd6NHRDQmp1bk9WSlFsd1BRbldXYUkweUEyWVpxLTdPUktZNEJDZEg5MHM1OWFMWXEtTkYxUGhIUzJZV2FPeTZDOHNDWG91RHhoLUtwYVhTMlFMNXJXN1ZHU1hQTGhGVkdBQnQ4bnppNTZFc0RDX2NpX3VpeDAtMXpqLUFhREFQUQ?oc=5",
+    "source": "Google News",
+    "time": "2027-01-01T22:36:00+00:00",
+    "meta": "Yahoo Tech"
+  },
+  {
+    "title": "Anthropic Says It Sent Claude Chat Titles to Fraud Vendor Sift",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMFk4ZGtWc3VuY2RieVhlanl6aTdSM3h3UDNVLUQ4UjlqVXliZjJMazFGck10Y0JkSHV6aTlVLTU5OThKWndIYkJnaVlwaGstZWlpb0VDUnpLSEg4TVd4Mk1NcHlIaVcwTkRMLWVkMUMxTnNHZ3hTUDJCVWZBTmF1TzdQcXlwd084bm4yOXJfM01mUThl?oc=5",
+    "source": "Google News",
+    "time": "2027-01-01T22:35:53+00:00",
+    "meta": "Startup Fortune"
+  },
+  {
+    "title": "Grok 5 has more horrendous terms than Anthropic",
+    "url": "https://twitter.com/digitalnoah/status/2139037363905220667",
+    "source": "Hacker News",
+    "time": "2027-01-01T22:10:32+00:00",
+    "meta": "23 分"
+  },
+  {
+    "title": "Anthropic Apologizes for Sending Claude Chat Information to Sift",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbVA3NzBOSkJRa05Zb1RQQ01NUlpYNjR5aURrbDBibGVhT3VDbm9uT1pKR3BzWi1TR2V1VFlEVWU3R213S1ZFNDJRcW9yRlV4V29id0J6U1BlTHpaNV85NEtYanN1dkRsUno4dHVLTXk3b1lwZkJpOUExZjlyVFdNaHh6aWxEbnJ0NHZfZzRLU2pFZ3JSa0d0dExkdDdMQ3lRc3JsWjFPNFA5Z1VGWUNvU1l0SkNDQk5wcURn?oc=5",
+    "source": "Google News",
+    "time": "2027-01-01T21:46:14+00:00",
+    "meta": "Gizmodo"
+  },
+  {
+    "title": "AI for Scientific Discovery: How Researchers Use Claude",
+    "url": "https://www.nber.org/papers/w36184",
+    "source": "Hacker News",
+    "time": "2027-01-01T21:01:57+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "Claude: the AI shared user data without their knowledge for two and a half years",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTkx2SGhodUJPRGNBY1hKUlFWd2JsTWEzeFNyelBRbkotUFVtb1RwOHNRS0wyMjZrMUlEYWYtUXlZdHBjSWdQYlJ6cjRqQWpocHFvWmJiN2xuOWowUnBUdXkwZkVKXzhOdkRZdi1ZdFN2UUNWMjUwQTU5UzUtRnBORmV0NXFwWHRaWW53?oc=5",
+    "source": "Google News",
+    "time": "2027-01-01T20:48:00+00:00",
+    "meta": "FrenchBreaches"
+  },
+  {
+    "title": "Claude Data Privacy Anthropic Admits Sift Error",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOVp0aFNtcUJ5WllWY09oZjFPSHRZa0hnUmlsajdiaGZweTFrUEppTW5uSzVydm90c1dZdHUwTTZuZTQ4X0p3ang5UlItbGFsQUp6NGxVb3VzR3ozcHRVa3c5Y29QcndQLWZhWkczUURkZkxyZmZyU3ZOQmJiUWF1S1F4Z0dwTHl5?oc=5",
+    "source": "Google News",
+    "time": "2027-01-01T20:30:25+00:00",
+    "meta": "App Developer Magazine"
+  },
+  {
+    "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb2lWTWItZEhidWdpME5VQmV2OGRFMHlhbTBnV1Q0QXdhVFBVMWs2YkNNRWdlZksyWWpxeXFzd1VESUFrMGJRakZBZmNCN0lybTB6YUVUMHRoVW9aOUJKVE5udmhWSkhrUVZ5dGxwM2lqR0E3dVE5aGlOTnhmbWU0NU9EdF9NREdseGJxN05XdmZhSWVsM0JhSFpMbE1raEFHcGtjRHByUGpVcWlTeXV6Q0hjdw?oc=5",
+    "source": "Google News",
+    "time": "2027-01-01T20:12:38+00:00",
+    "meta": "Bloomberg.com"
+  },
+  {
+    "title": "From Jira Ticket to Pull Request with Claude Code",
+    "url": "https://blog.serghei.pl/posts/from-jira-ticket-to-pull-request-with-claude-code/",
+    "source": "Hacker News",
+    "time": "2027-01-01T19:55:14+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "Anthropic Apologizes After Sending 2.5 Years of Claude Data to Sift",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdlNoTDd1dXBtam92UEFjOE5pZnplSDRHaGdGaUV6Rmc4TFA4Qi1DOEdneDFoRDhHdTB3Z0ZFMHotZjRaaDh6UHhsUC1uLU80eFJ1UXpybFN1cHFPcUdRcFdxN01FTG0ydmR3ekJ4YUtHcDNLTHJFbVNKeGl2MDdndnN0bnRYWjA1MFplejA4WHZNb3I5dXB6LV9vMGowV2R5VFdr?oc=5",
+    "source": "Google News",
+    "time": "2027-01-01T19:52:59+00:00",
+    "meta": "The Mac Observer"
+  },
+  {
+    "title": "With 43k agents and 5.3k employees, Anthropic is a company of agents",
+    "url": "https://paulkedrosky.com/chart-of-the-day-year-anthropic-is-an-agentic-company-with-a-human-wrapper/",
+    "source": "Hacker News",
+    "time": "2027-01-01T19:31:19+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+    "url": "https://www.rnz.co.nz/news/business/3401818/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents",
+    "source": "Hacker News",
+    "time": "2027-01-01T18:57:20+00:00",
+    "meta": "5 分"
+  },
+  {
+    "title": "Gemini Now Ignores Rules, Similar to Claude. What's Your AI Quality Solution?",
+    "url": "https://news.ycombinator.com/item?id=51150064",
+    "source": "Hacker News",
+    "time": "2027-01-01T18:25:29+00:00",
+    "meta": "7 分"
+  },
+  {
+    "title": "Show HN: Ordo Claude Code development workflow plugin",
+    "url": "https://github.com/gfarkas-ep/ordo",
+    "source": "Hacker News",
+    "time": "2027-01-01T18:24:11+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "Harvard Just Broke Claude and ChatGPT [video]",
+    "url": "https://www.youtube.com/watch?v=7cwipM92sfQ",
+    "source": "Hacker News",
+    "time": "2027-01-01T17:29:22+00:00",
+    "meta": "1 分"
+  },
+  {
+    "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "source": "Hacker News",
+    "time": "2027-01-01T17:20:37+00:00",
+    "meta": "65 分"
+  },
+  {
+    "title": "Asked Claude for LUKS, ext4 and btrfs drivers for Windows, it delivered",
+    "url": "https://github.com/pinting/volume-drivers",
+    "source": "Hacker News",
+    "time": "2027-01-01T17:09:36+00:00",
+    "meta": "4 分"
+  },
+  {
+    "title": "Anthropic Fell 6% in 2026's Final Session, Closing Below Where Jim Cramer's Trust Bought In. Can ANT Stock Hit $175 in 2027?",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZWJhYUlTTk5UeGhaYmtCX2xqS0RmMldFczI2dGc4VGFLMUFES3c1VmUtRFVDdXZ6RFczMWp3U0RmMWlzeldqTnFOUmQxdlJmNC1CSk9hRTV3ZWNaZjI4dEwtcml4X2ZWbV9tX2w2LTBFZHlBcWVRMENrWVM2WnJfRk5QYzBhMjB5eHdlMEJQdGgyYXpqTDhkQW5rdnNsM1ZKVk1qVkw4Tm9IaG9lSDcwbFFMc0xyMlp6MjB4bmFYcmhBem5kTnVDMENOek5aaGpLdENsRHh2aHduRVhJQWF3Vm9peHIwSjF6ZmtpUUxpOW85ZDQ?oc=5",
+    "source": "Google News",
+    "time": "2027-01-01T17:07:00+00:00",
+    "meta": "24/7 Wall St."
+  },
+  {
+    "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOekxraXduQVB3WGJ4LUZ5LXg5dUhYbG9aWEotUTBIZ0pKODQyMUtJWk1SSUc2NTJ0a3VYcW1xaTVYSGwzRXdHemFUd1BxTnJMV24yc1o2SlBPY0tlTnRwUlQtZ0t1cU9LZkNadUV2QzRJUkJLRVZpSTZPYWwwMXMtZUJsSVNnQnJ6bjM2TEVGd1V1a3dGZjEtc2hJS0VmMjRxV2c?oc=5",
+    "source": "Google News",
+    "time": "2027-01-01T16:56:47+00:00",
+    "meta": "The Verge"
+  },
+  {
+    "title": "cc10x – The Loop Engine for Claude Code",
+    "url": "https://github.com/romiluz13/cc10x",
+    "source": "Hacker News",
+    "time": "2027-01-01T16:39:52+00:00",
+    "meta": "2 分"
+  },
+  {
+    "title": "Hidden module in Claude Desktop raises privacy concerns after Anthropic confirms secretive test",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd3V5TWdLUDMzN0NNSGYwMzlWU0tHTW40WU1wTUtPRWZwM0o0akgzcVJqaEZxUEFxejNqOGVtOXFHV3IxRFlSc2JpUHd1YUNFYlZjVHFiV29rczIyTjNMNXJDZ2w1S0NHdjR3WkY4RzFSQWFhMlhCY1dhM3NMWEx2emVtemlWNXRSLUhwVUp0bkdoWmw5aHRz?oc=5",
+    "source": "Google News",
+    "time": "2027-01-01T16:39:00+00:00",
+    "meta": "Yahoo Tech"
+  },
+  {
+    "title": "Newer Claude seems more willing to implement user tracking",
+    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "source": "Hacker News",
+    "time": "2027-01-01T16:38:30+00:00",
+    "meta": "284 分"
+  },
+  {
+    "title": "Anthropic Shared Claude Chat Titles With Fraud Vendor for Over Two Years",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ0RQTlE2Y2s0SHNsQW1DY2VPS2dkNFFqVW1zdXVjN2VMQzE2QmlDQURKMTlTQzBqLVFsTFlUWjdPS2ZUT3pEVjh5cF8yMndRY1FCMEtEZlNqcEdpNDlMNGJmY3VMRUpLV0ZhREhpOHZuQ3pNRHlzZHdWcXpoQU5odHNxX1duYzhoeGc5YzAxTkxHUksxdkpN?oc=5",
+    "source": "Google News",
+    "time": "2027-01-01T16:31:19+00:00",
+    "meta": "Yahoo Tech"
+  },
+  {
+    "title": "melon: Chromium, MV2 and MV3 Extensions, Claude and Codex Agents",
+    "url": "https://github.com/ybouane/melon",
+    "source": "Hacker News",
+    "time": "2027-01-01T16:25:09+00:00",
+    "meta": "1 分"
   },
   {
     "title": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3bzNISExtVFFiaGJhRGtnQXpkeHVncm1EeElpQWNXS3NydHh2eks5TzBXbEdJWUJLdDdSQUdNdUN0dl9BeGZzLWZ2OWFZX3RMclVCOXN2XzM4cFlMbFJuSlhlQkNYNE4xd3ZySko3eTJSVW0w?oc=5",
     "source": "Google News",
-    "time": "2026-12-31T21:00:40+00:00",
+    "time": "2027-01-01T16:03:26+00:00",
     "meta": "BeInCrypto"
   },
   {
-    "title": "Google Now Anthropic Code",
-    "url": "https://discuss.google.dev/t/trusted-automation-with-google-antigravity-scaling-secure-finance-integrations-from-40-days-to-5/383313",
+    "title": "Export Your Claude Data",
+    "url": "https://support.claude.com/en/articles/9450526-export-your-claude-data",
     "source": "Hacker News",
-    "time": "2026-12-31T20:25:12+00:00",
-    "meta": "3 分"
-  },
-  {
-    "title": "Claude users sue Anthropic over hidden 'Umber Finch' scanning software",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
-    "source": "Hacker News",
-    "time": "2026-12-31T20:18:15+00:00",
-    "meta": "5 分"
-  },
-  {
-    "title": "Claude Code waited for me 3,136 times in 90 days",
-    "url": "https://news.ycombinator.com/item?id=51137781",
-    "source": "Hacker News",
-    "time": "2026-12-31T19:40:02+00:00",
-    "meta": "5 分"
-  },
-  {
-    "title": "Anthropic is under fire again as it’s accused of sending plaintext Claude conversation titles to a third party",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU0NaLUNaSm1ucVllWlhUYWxaeTJaUkxyUkxsc25iaUh2OEFab2hEUk9wNXRZY3NQOWV3RE1DdjQyOUY1NEtHc1VmRkFSX1JZOFFGeml6UzhvM3pqcXhqWnNzZXNya2g5S0RfZk5yUFJuMUwwNDhCOW9pNXVUWFQ4SjU3NXE4aDQwb0hveGsyYVdOV3RaZ1VxNXFVSGJOTzM2dEpnV0ZhOFFXVE5sQlhfSHhlbWc3VXFIRDdCYmgyYTVVaU9WNmFTSUhGTm1Zdw?oc=5",
-    "source": "Google News",
-    "time": "2026-12-31T19:27:37+00:00",
-    "meta": "XDA"
-  },
-  {
-    "title": "Every new Democrat in the House has campaign money from people at Anthropic",
-    "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
-    "source": "Hacker News",
-    "time": "2026-12-31T19:00:34+00:00",
-    "meta": "314 分"
-  },
-  {
-    "title": "Show HN: I gave Claude ears on a 6 year old laptop with 6 GB RAM",
-    "url": "https://github.com/ryman-dev/oreille-mcp",
-    "source": "Hacker News",
-    "time": "2026-12-31T18:18:49+00:00",
-    "meta": "2 分"
-  },
-  {
-    "title": "Anthropic keeps on chugging, includes spyware in Claude Desktop [video]",
-    "url": "https://www.youtube.com/watch?v=y982L9vAwN8",
-    "source": "Hacker News",
-    "time": "2026-12-31T18:15:24+00:00",
-    "meta": "6 分"
-  },
-  {
-    "title": "Anthropic Economic Index data release: December 2026",
-    "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
-    "source": "Hacker News",
-    "time": "2026-12-31T17:40:43+00:00",
-    "meta": "2 分"
-  },
-  {
-    "title": "Anthropic clashes with Musk’s companies SpaceX and Tesla over alleged use of Claude to train Grok",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kSDdkWkl6dEhOZmtDQkxJS1ZwYzVnckxVNEFpVVI4Q0lIY2RuQVVwX3huQjJqUlhiWnE5RFNuQmR3cndnZVZDcXJvLWFzcDcwOU9EZ0Joc0VKeHlTN2JtMFN6WmpsN2RLNnl6Nw?oc=5",
-    "source": "Google News",
-    "time": "2026-12-31T17:38:13+00:00",
-    "meta": "Ynetnews"
-  },
-  {
-    "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
-    "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxORU5ZUDkyYkprcjl6Z3FkdENpWUlnMm5Vb2FPUVJyeng2a2E3dkd2eVMwVW9kVG1Tc3dpRmJVU3lpdHFjRjJmZnpNSzFqVHNib256OTJZQmltdG5KR1FRZWotN1A3eUE0aGkyYVAzRmpLV1c5WkhQd0RSLUdOaUdCOUROdnZvYXZwb093YWt0enI0YVhUU3ByckxrWHNyNnNQeG5sZi04WFhTcDRHZHVrQTU2VlBhWnhra2lFTHFmUHZHaTNQbHFnVnRqRjBWcUVmOVFjOFR4Y0ZsMzN4U3E5NEtMamZfWnF6LWcxb25hNVNGNGkta0djUENOMGhheHR5WHhvTlRyX3Zzamk5Y2ZHME45cXNzclBYbFQwTHJaVnVIWTFZTkNDeVIwcFFGZXJZWmlXMjFmamYwSTVsbDJoZE9vQjJuaVlCeEd2OHYwVzR5RUN6QjhDLW5FN0dXTHpOblFSZWp1MERsTVN1?oc=5",
-    "source": "Google News",
-    "time": "2026-12-31T17:32:23+00:00",
-    "meta": "Tom's Hardware"
-  },
-  {
-    "title": "Musk downplays use of Anthropic's AI to train Grok",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ETVptME5hNV91SjNWT1ViclMzdnBSc0pOX3gyam80aDZqMF9kMFVnYXVuNW0xR0VmdDZBRmpnc01ZdnFCenRZN0EzdGtXZjZsRU5UVF8zckM1ZzBYTEFRX1RKVmhQM2VRaGo3T1RDWXo3ODJ0bDZTNm5wMzhhUQ?oc=5",
-    "source": "Google News",
-    "time": "2026-12-31T17:00:04+00:00",
-    "meta": "Tech Xplore"
-  },
-  {
-    "title": "SpaceX Reportedly Used Anthropic's Claude AI to Train Grok",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNczgycmJ1b0xocEhDX1NxUVM1UWZpQ3pxOHptRG90a3BvckZrY1ZZZ05PblpDeXN1cW5nT01WcEVqbEJoN3VwLVlxc2xCMGY0MENpb0RQLXgySTY2UmVjaW9abHF6bGN1Y2ltS1M2azJkQ1dLZW51Z2w3em5KaU9qcTIxcEVLeG5iZVJJbG5WTV90NVZG?oc=5",
-    "source": "Google News",
-    "time": "2026-12-31T16:33:00+00:00",
-    "meta": "Tempo.co English"
-  },
-  {
-    "title": "Claude Sift Beacon Evidence",
-    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-    "source": "Hacker News",
-    "time": "2026-12-31T16:22:24+00:00",
-    "meta": "798 分"
-  },
-  {
-    "title": "I've been buying unbanned Claude accounts for days. Here's what they're for",
-    "url": "https://chinatter.com/p/v2ex-1268945/",
-    "source": "Hacker News",
-    "time": "2026-12-31T16:16:58+00:00",
+    "time": "2027-01-01T14:29:33+00:00",
     "meta": "1 分"
   },
   {
-    "title": "I set up Claude Code to build Garmin watch faces and games",
-    "url": "https://myday24.com/blog/how-i-build-garmin-watch-faces-with-ai-agents/",
+    "title": "Anthropic admits sharing Claude users' chat titles and location data",
+    "url": "https://securityaffairs.com/206990/cyber-crime/anthropic-admits-sharing-claude-users-chat-titles-and-location-data-with-fraud-detection-vendor.html",
     "source": "Hacker News",
-    "time": "2026-12-31T16:16:54+00:00",
-    "meta": "2 分"
+    "time": "2027-01-01T14:20:50+00:00",
+    "meta": "8 分"
   },
   {
-    "title": "What Claude collects beyond your conversations: A macOS endpoint audit",
-    "url": "https://github.com/markjacksonfishing/markjacksonfishing/blob/main/blog/claude-sift-mac-audit.md",
+    "title": "Grok 5 is clearly not distilled from Anthropic",
+    "url": "https://twitter.com/dylan522p/status/2138797491889807412",
     "source": "Hacker News",
-    "time": "2026-12-31T15:27:58+00:00",
-    "meta": "2 分"
+    "time": "2027-01-01T14:20:33+00:00",
+    "meta": "1 分"
   },
   {
-    "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-    "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-    "source": "Hacker News",
-    "time": "2026-12-31T15:09:24+00:00",
-    "meta": "257 分"
-  },
-  {
-    "title": "SpaceX Lost Anthropic’s AI for Grok “After Getting Caught.” TeraWulf, Anthropic’s $19 Billion Landlord, Could Win",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMXhIMjA0ZkFQeHJ4cFhWLUVvT2VzTjlSZURlZXhRSnJ5NkgzV3lnYmVRSVJBMnZsTFJVN0ljV28wZ1pGVnJaaktrRXhPZ2Y2QUxDNkRZTXA2RnJWSjc3Z1NNbms3T2FKX1Y3eWpfMjB6RHJJYlJZV2lpaU1jSHUzZ1NrZ2x0aEYxeXZPY2NCSlBWTVRwdFVNWQ?oc=5",
-    "source": "Google News",
-    "time": "2026-12-31T14:51:21+00:00",
-    "meta": "Yahoo Finance"
-  },
-  {
-    "title": "The 37 Billion Reasons Musk Won’t Hit Anthropic After Claude Cutoff",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT3FDcFpNd001ZURoQ2NRUGZFLXo4dVhNV0tLYnl2d04xTXR0eUFwbzFwcThkZFdQSWtlNGYwNUItV3lielp6OEFmeWM2MERkc3FVbTc0UmFjRHBnTEhwX2xUSmFMRjBaeExycTNudWFKNjhINlp1dWRVWXQ5NWJoRlo4ZGEzMkUyb3RTVWw0NmZhdXJxUXFVbHJFUldINUxCWHNxSEo0cFV4X2dBMWhGbXZBWk1WQmVPZWc?oc=5",
-    "source": "Google News",
-    "time": "2026-12-31T14:42:40+00:00",
-    "meta": "Forbes"
-  },
-  {
-    "title": "Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain — telemetry included hardware details, timestamps, and chat URLs with zero exemptions for enterprise customers",
-    "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQdFVhRDN3ZXZINl9wT3JxZmZ4VkZ3cEZ2TVhDV1BOWFcwRy0yOExxTUZzOG1tSUdoNWdVemZ1WFlRZURzcmZXSDJpUXVleWRpbDNlQUdoZlBhSVJaUk1sRGQyQkw1WjhoSXZ5UExZSGdGMF9JV0FreGRYRGxZdUN4dTJLUEdkU004YkN0akJHM2R1WGU5VzBPRWdmYi01dmR4bFhfamltMkxiNG80R2RVM2hpdXNqSWFiaUg0VGVjTk5sYmpxclBpMDNCUEpHRDEyQkxtSEEzdWV1ZWtpMEtWbHBYdU9MS2pyTWJyMF9lbmZBVktQZk84ZFV2MVM1VHlyNG9YaEVHLWhLQzZqT3NKamI4djdMLWZpdVVJMTQzQnQ3ckNDMDh5bXcta25USHRBN2hMV1VITXR5R1VmZGtYbHJoZXNEZXM0bTd5X3dFaUc4VWFtX0lqY1Qwc3Bsa2pUcTFNVG10eExfQ3ZWSHJUUFZjM3ZZcFpESXc?oc=5",
-    "source": "Google News",
-    "time": "2026-12-31T13:57:20+00:00",
-    "meta": "Tom's Hardware"
-  },
-  {
-    "title": "Unrequested \"safety\" changes by Claude",
-    "url": "https://claude-safety-audit.hambonethewise.workers.dev",
-    "source": "Hacker News",
-    "time": "2026-12-31T13:49:01+00:00",
-    "meta": "122 分"
-  },
-  {
-    "title": "Why Anthropic's Reckoning Could Eclipse FTX: The 'Altruism' Cult Strikes Again",
-    "url": "https://imagine27.com/post/altruism-cult-communism-in-sf/",
-    "source": "Hacker News",
-    "time": "2026-12-31T13:01:17+00:00",
-    "meta": "12 分"
-  },
-  {
-    "title": "ChatGPT and Claude send identifying analytics in private mode",
-    "url": "https://github.com/shmulc8/private-chat-telemetry",
-    "source": "Hacker News",
-    "time": "2026-12-31T12:17:09+00:00",
-    "meta": "4 分"
-  },
-  {
-    "title": "Show HN: Artisan Editor – An App for Claude, Codex, Gemini and OpenCode",
-    "url": "https://github.com/artisanstreet/editor",
-    "source": "Hacker News",
-    "time": "2026-12-31T12:05:25+00:00",
-    "meta": "2 分"
-  },
-  {
-    "title": "Anthropic Class Action Lawsuit Over Hidden Claude Desktop Device Check",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWXM4dXZSaGVONFRuSjY5WUdDNU1sTjc1RnNtS0FxZmtDMk03dU5PcFZIcHI0c0dsNTJKYkh0ZjB3eU9TNkJqY3RoLXVvcVlTcFFuNjdEbXA5MWtwYTJkNktDNjNLc0FfdU1ZSVI5cWJKbTZxclNRZmdMblJ4U0ZBYzFhbE5uR3E0M0ROTTJPSjM1SnZSYTZTMHdILU02QVliQkZuRXZCU3VwXzdQTFpabWhJdUJCM09IZEFpa1VQYw?oc=5",
-    "source": "Google News",
-    "time": "2026-12-31T12:04:00+00:00",
-    "meta": "ClashReport"
-  },
-  {
-    "title": "kollinger/llm-usage-dashboard — Local-first dashboard for LLM usage, live rate limits, token history, and API price estimates across Codex, Claude Code, Gemini, Ollama, OpenAI, and Anthropic.",
-    "url": "https://github.com/kollinger/llm-usage-dashboard",
+    "title": "psenger/ollama-claude-proxy — Lightweight Flask proxy that exposes Ollama HTTP endpoints backed by Anthropic's Claude API. Use Claude models in Ollama-compatible IDE plugins and tools. Docker ready.",
+    "url": "https://github.com/psenger/ollama-claude-proxy",
     "source": "GitHub",
-    "time": "2026-12-31T11:45:45+00:00",
-    "meta": "4 ⭐"
+    "time": "2027-01-01T13:36:07+00:00",
+    "meta": "2 ⭐"
   },
   {
-    "title": "We gave Claude Code a live stream",
-    "url": "https://www.twitch.tv/sloppy_ai",
-    "source": "Hacker News",
-    "time": "2026-12-31T11:01:47+00:00",
-    "meta": "3 分"
-  },
-  {
-    "title": "Anthropic gives Microsoft a new kind of rival",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZzhxeTdXeGxQRXptb3pWNW0yYk1xZFNncUZrSlg2eVgxNFdydzBwNTdLeEtFM0ZyQTdmNWlscFJGamd6Q2hybkxTaVJSYWRtdExFQ25hcGI0MU91WVY4V0paQ3ZCLURNOC1RVGxwbTVlX0NRVUhqMHNkY3F3NE1IeDh1TlluUGZmM3ZHeXpmOGdoay1ZckdIcG1jbnJldw?oc=5",
+    "title": "AI round-up: Anthropic apologises after two Claude privacy incidents",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fV2RkZ1BpVURoMHhKdXp5N0xDbmg2dWtxa05GX0pHTUg1N3U1enZ5eURyQUlkVzBLZmtDM0V4MWZuU2NRejJaN0RfZ0duc2JQMHF4M1NsZDJGZ2E2ekRZbkRBM09IdFZKWG1Mdk1TYkVyeDg?oc=5",
     "source": "Google News",
-    "time": "2026-12-31T10:00:00+00:00",
-    "meta": "Business Insider"
+    "time": "2027-01-01T13:14:12+00:00",
+    "meta": "Home of Direct Commerce"
+  },
+  {
+    "title": "Claude chat titles were sent to fraud vendor Sift in error",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcDRJeXZvUkJHMDVoT1NseFpWX3JMMUNqcjkwNU9oMDl0R1pCM2trVEhOYzk4c2F5cWFmdFlObHl5Y0N0S09jZ3lUVkFvOWhwSjlTZDg2REpfNGc0c3ZUZWxSRWRvdGhWUThMNTNhRzBhQlNYNnM3OEhxNXhpNVhtbFJmY0U?oc=5",
+    "source": "Google News",
+    "time": "2027-01-01T13:12:16+00:00",
+    "meta": "Resultsense"
+  },
+  {
+    "title": "Days after getting caught, Anthropic pulls the plug on Claude’s secret system checks",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNXlmU2ZIOGRkNmdnbWhpMkplczVHMkFPdWU4S01nV1RvMEg1czF1eGdpcnF4NTNZUGFHM1l5MVZ6NUM2SWxueV9VdTdZT3JwNEdrclRfcHRVdG5vU2NqQ2lyLUwwUE9CWll2Q1hxMzRjRTNpODNGaDdib1lLbzZXUEJRaXRrQ1M2aWhTUWpSUHlYV0NFREZz?oc=5",
+    "source": "Google News",
+    "time": "2027-01-01T12:44:56+00:00",
+    "meta": "Yahoo Tech"
+  },
+  {
+    "title": "Anthropic Says It Mistakenly Sent Claude Chat Titles to Sift",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNHYxX01YNWVTb3l5Um0ySkhMTnJnaE1VeWlITGxBcWVrSFZiclBjb01LRzRTelZzX0FhUC1seUlDeksyQ2JnMXB0My1iYlBhU1F6aDdiU2ozWG01bWN5RWVZREh5WldBSXV2NWRMd3FoSXVFZ1ZwQ2VkdURlLXVzWXEwa256UW16bFBnc3FJTzJUUnItTm5uOE9n?oc=5",
+    "source": "Google News",
+    "time": "2027-01-01T12:43:52+00:00",
+    "meta": "The Defiant"
+  },
+  {
+    "title": "LJR18531/sandboxcatch — DreamAV 云镜沙箱 · SandboxCatch 源码可见 WebView2 前端（私有许可，关键检测组件闭源；MITNC-1.1 No-Capture 条款，禁止 Anthropic/Claude 读取抓取）",
+    "url": "https://github.com/LJR18531/sandboxcatch",
+    "source": "GitHub",
+    "time": "2027-01-01T12:39:27+00:00",
+    "meta": "0 ⭐"
   }
 ]
